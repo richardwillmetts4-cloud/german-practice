@@ -1,0 +1,10 @@
+{
+  "name": "german-practice",
+  "private": true,
+  "version": "1.0.0",
+  "description": "German Practice: a simple, installable German learning app.",
+  "scripts": {
+    "build": "node scripts/build.js",
+    "start": "node scripts/build.js && npx --yes serve dist"
+  }
+}
