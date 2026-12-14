@@ -10,7 +10,7 @@
  */
 
 // The app's web address on Vercel. "Import new lessons" copies new lessons from here into this Sheet.
-var APP_URL = "https://german-practice.vercel.app";
+var APP_URL = "https://german-practice-xi.vercel.app";
 var LEVELS = ["A2", "B1", "B2", "C1", "C2"];
 
 function onOpen() {
@@ -153,23 +153,64 @@ function placement_() {
   });
 }
 
-// ---------- progress (Progress tab: User | Updated | Level | Lessons done | Data) ----------
+// ---------- progress (Progress tab: one row per user; easy-to-read usage columns, raw Data last) ----------
+var PROGRESS_HEADER = ["User", "Last used", "Level", "Lessons done", "Average score %", "Days used", "Days used (last 7)", "Words in review", "Idioms learnt", "Last lesson", "Data"];
+var DATA_COL = PROGRESS_HEADER.length;
+
 function userKey_(name) { return String(name || "").trim().toLowerCase(); }
 
 function progressSheet_() {
   var ss = SpreadsheetApp.getActiveSpreadsheet();
   var sh = ss.getSheetByName("Progress");
-  if (!sh) { sh = ss.insertSheet("Progress"); sh.appendRow(["User", "Updated", "Level", "Lessons done", "Data"]); }
+  if (!sh) sh = ss.insertSheet("Progress");
+  var head = sh.getLastRow() ? sh.getRange(1, 1, 1, Math.max(sh.getLastColumn(), 1)).getValues()[0] : [];
+  if (head.join("|") !== PROGRESS_HEADER.join("|")) {
+    // Upgrade an old 5-column layout (User | Updated | Level | Lessons done | Data) to the new one.
+    if (sh.getLastRow() >= 2 && head[4] === "Data") {
+      var old = sh.getRange(2, 1, sh.getLastRow() - 1, 5).getValues();
+      sh.getRange(2, 1, old.length, Math.max(sh.getLastColumn(), DATA_COL)).clearContent();
+      old.forEach(function (r, i) { var d; try { d = JSON.parse(r[4]); } catch (e) { d = null; } if (d) sh.getRange(i + 2, 1, 1, DATA_COL).setValues([progressRow_(r[0], d, r[1])]); });
+    }
+    sh.getRange(1, 1, 1, DATA_COL).setValues([PROGRESS_HEADER]).setFontWeight("bold");
+    sh.setFrozenRows(1);
+  }
   return sh;
+}
+
+function progressRow_(name, data, when) {
+  var done = data.done || {};
+  var ids = Object.keys(done);
+  var total = 0, last = null;
+  ids.forEach(function (id) {
+    var d = done[id] || {};
+    total += Number(d.score) || 0;
+    if (d.date && (!last || d.date >= last.date)) last = { id: id, date: d.date };
+  });
+  var days = Array.isArray(data.days) ? data.days : [];
+  var weekAgo = Utilities.formatDate(new Date(Date.now() - 6 * 864e5), Session.getScriptTimeZone(), "yyyy-MM-dd");
+  var recent = days.filter(function (d) { return String(d) >= weekAgo; }).length;
+  return [
+    name,
+    when || new Date(),
+    data.level || "",
+    ids.length,
+    ids.length ? Math.round(total / ids.length) : "",
+    days.length,
+    recent,
+    Object.keys(data.srs || {}).length,
+    Object.keys(data.idioms || {}).length,
+    last ? last.id + " (" + last.date + ")" : "",
+    JSON.stringify(data)
+  ];
 }
 
 function getProgress_(name) {
   var key = userKey_(name); if (!key) return null;
   var sh = progressSheet_();
   if (sh.getLastRow() < 2) return null;
-  var vals = sh.getRange(2, 1, sh.getLastRow() - 1, 5).getValues();
+  var vals = sh.getRange(2, 1, sh.getLastRow() - 1, DATA_COL).getValues();
   for (var i = 0; i < vals.length; i++) {
-    if (userKey_(vals[i][0]) === key) { try { return JSON.parse(vals[i][4]); } catch (e) { return null; } }
+    if (userKey_(vals[i][0]) === key) { try { return JSON.parse(vals[i][DATA_COL - 1]); } catch (e) { return null; } }
   }
   return null;
 }
@@ -179,12 +220,12 @@ function saveProgress_(name, data) {
   var lock = LockService.getScriptLock(); lock.waitLock(10000);
   try {
     var sh = progressSheet_();
-    var row = [name, new Date(), data.level || "", Object.keys(data.done || {}).length, JSON.stringify(data)];
+    var row = progressRow_(name, data);
     var n = sh.getLastRow();
     if (n >= 2) {
       var names = sh.getRange(2, 1, n - 1, 1).getValues();
       for (var i = 0; i < names.length; i++) {
-        if (userKey_(names[i][0]) === key) { sh.getRange(i + 2, 1, 1, 5).setValues([row]); return; }
+        if (userKey_(names[i][0]) === key) { sh.getRange(i + 2, 1, 1, DATA_COL).setValues([row]); return; }
       }
     }
     sh.appendRow(row);
