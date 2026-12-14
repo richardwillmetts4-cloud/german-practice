@@ -20,6 +20,7 @@ Vercel runs `node scripts/build.js` on every push. It stamps a new version into 
 2. Replace everything in `Code.gs` with `apps-script/Code.gs` from this repo and save.
 3. **Deploy > New deployment**, type **Web app**, Execute as **Me**, Who has access **Anyone**. Approve the permissions.
 4. Copy the URL ending in `/exec` into `public/config.js` (`SCRIPT_URL`) and push.
+5. Reload the Sheet and use **German Practice > Import new lessons from the app** to copy the lessons in. Run it again whenever new lessons are added; it only adds topics that aren't in the Sheet yet.
 
 ## Run locally
 

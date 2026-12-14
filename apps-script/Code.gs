@@ -9,6 +9,66 @@
  * and keeps each person's progress in the Progress tab (one row per user name).
  */
 
+// The app's web address on Vercel. "Import new lessons" copies new lessons from here into this Sheet.
+var APP_URL = "https://german-practice.vercel.app";
+var LEVELS = ["A2", "B1", "B2", "C1", "C2"];
+
+function onOpen() {
+  SpreadsheetApp.getUi().createMenu("German Practice")
+    .addItem("Import new lessons from the app", "importLessons")
+    .addToUi();
+}
+
+/** Adds topics, idioms and placement questions that are in the app but not yet in this Sheet. Existing rows are never changed. */
+function importLessons() {
+  var ss = SpreadsheetApp.getActiveSpreadsheet();
+  var have = {};
+  rows_("Topics").forEach(function (r) { have[r[0]] = true; });
+  var added = 0;
+  LEVELS.forEach(function (level) {
+    var res = UrlFetchApp.fetch(APP_URL + "/content/" + level + ".json", { muteHttpExceptions: true });
+    if (res.getResponseCode() !== 200) return;
+    var topics = JSON.parse(res.getContentText()).topics || [];
+    var T = [], W = [], X = [];
+    topics.forEach(function (t) {
+      if (have[t.id]) return;
+      var lines = function (a) { return (a || []).map(function (p) { return p[0] + " = " + p[1]; }).join("\n"); };
+      T.push([t.id, t.level, String(t.n), t.subject, t.title, t.summary || "", t.intro || "", t.grammar.title || "", t.grammar.explain || "", lines(t.grammar.table), lines(t.grammar.examples)]);
+      (t.words || []).forEach(function (w) { W.push([t.id, w.de, w.en, w.ex || "", w.exEn || ""]); });
+      (t.exercises || []).forEach(function (q) { X.push([t.id, q.type, q.q || "", q.en || "", (q.options || []).join(" | "), q.answer || "", q.explain || "", q.say || ""]); });
+    });
+    appendText_(ss.getSheetByName("Topics"), T);
+    appendText_(ss.getSheetByName("Words"), W);
+    appendText_(ss.getSheetByName("Exercises"), X);
+    added += T.length;
+  });
+  var idiomsHave = {};
+  rows_("Idioms").forEach(function (r) { idiomsHave[r[0]] = true; });
+  var ir = UrlFetchApp.fetch(APP_URL + "/content/idioms.json", { muteHttpExceptions: true });
+  var newIdioms = 0;
+  if (ir.getResponseCode() === 200) {
+    var I = (JSON.parse(ir.getContentText()).idioms || []).filter(function (i) { return !idiomsHave[i.de]; })
+      .map(function (i) { return [i.de, i.literal || "", i.meaning, (i.wrong || [])[0] || "", (i.wrong || [])[1] || "", i.ex || "", i.exEn || ""]; });
+    appendText_(ss.getSheetByName("Idioms"), I); newIdioms = I.length;
+  }
+  if (!rows_("Placement").length) {
+    var pr = UrlFetchApp.fetch(APP_URL + "/content/placement.json", { muteHttpExceptions: true });
+    if (pr.getResponseCode() === 200) {
+      appendText_(ss.getSheetByName("Placement"), (JSON.parse(pr.getContentText()).questions || []).map(function (q) {
+        return [q.level, q.q, q.en || "", q.options.join(" | "), q.answer];
+      }));
+    }
+  }
+  ss.toast("Added " + added + " topics and " + newIdioms + " idioms.", "German Practice", 8);
+}
+
+function appendText_(sh, data) {
+  if (!sh || !data.length) return;
+  var range = sh.getRange(sh.getLastRow() + 1, 1, data.length, data[0].length);
+  range.setNumberFormat("@"); // keep everything as plain text, so nothing turns into a date or formula
+  range.setValues(data);
+}
+
 function doGet(e) {
   var p = (e && e.parameter) || {};
   try {
