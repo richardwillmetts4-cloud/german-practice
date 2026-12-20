@@ -34,6 +34,14 @@ self.addEventListener("fetch", function (event) {
   var url = new URL(req.url);
   if (url.origin !== self.location.origin) return;
   if (url.pathname.endsWith("/sw.js")) return;
+  // Daily listening changes every day: always try the network first, use the saved copy offline.
+  if (url.pathname.indexOf("/listening/") !== -1) {
+    event.respondWith(caches.open(CACHE).then(function (c) {
+      return fetch(req).then(function (res) { if (res.ok) c.put(req, res.clone()); return res; })
+        .catch(function () { return c.match(req); });
+    }));
+    return;
+  }
   event.respondWith(
     caches.open(CACHE).then(function (c) {
       var key = req.mode === "navigate" ? "index.html" : req;

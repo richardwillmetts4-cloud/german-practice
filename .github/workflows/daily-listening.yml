@@ -1,0 +1,31 @@
+# Every morning: fetch today's German news audio, make questions with Google's free Gemini,
+# and save them to public/listening/latest.json. Vercel then updates the app by itself.
+# One-time setup: add a repository secret called GEMINI_API_KEY (free key from https://aistudio.google.com/apikey).
+name: Daily listening
+on:
+  schedule:
+    - cron: "15 6 * * *"   # 06:15 UTC = 07:15 in Germany (winter), 06:15 in the UK
+  workflow_dispatch: {}     # lets you run it by hand from the Actions tab
+permissions:
+  contents: write
+concurrency: daily-listening
+jobs:
+  listening:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - run: node scripts/daily-listening.js
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      - name: Save the new episode
+        run: |
+          if git diff --quiet -- public/listening; then echo "Nothing new"; exit 0; fi
+          git config user.name "daily-listening"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add public/listening
+          git commit -m "Daily listening $(date -u +%F)"
+          git push
