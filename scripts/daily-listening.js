@@ -29,6 +29,13 @@ const MODELS = (process.env.GEMINI_MODEL ? [process.env.GEMINI_MODEL] : [])
   .concat(["gemini-flash-latest", "gemini-3.8-flash", "gemini-3.6-flash", "gemini-flash-lite-latest"]);
 const MAX_AUDIO = 18 * 1024 * 1024; // inline audio limit (Gemini allows about 20 MB per request)
 
+const T0 = Date.now();
+function log(msg) { console.log("[" + Math.round((Date.now() - T0) / 1000) + "s] " + msg); }
+// Every network call has a time limit, so one slow server can't hold up the whole job.
+function get(url, opts, seconds) {
+  return fetch(url, Object.assign({}, opts, { signal: AbortSignal.timeout(seconds * 1000) }));
+}
+
 function decode(s) {
   return String(s || "")
     .replace(/^\s*<!\[CDATA\[([\s\S]*?)\]\]>\s*$/, "$1")
@@ -86,10 +93,12 @@ async function askGemini(src, item, audio) {
   };
   let lastErr = "";
   for (const model of MODELS) {
+    if (Date.now() - T0 > 9 * 60 * 1000) { lastErr += " (out of time)"; break; }
     try {
-      const res = await fetch("https://generativelanguage.googleapis.com/v1beta/models/" + model + ":generateContent", {
+      log("asking " + model);
+      const res = await get("https://generativelanguage.googleapis.com/v1beta/models/" + model + ":generateContent", {
         method: "POST", headers: { "Content-Type": "application/json", "x-goog-api-key": KEY }, body: JSON.stringify(body)
-      });
+      }, 180);
       const j = await res.json();
       if (!res.ok) { lastErr = model + ": " + res.status + " " + ((j.error && j.error.message) || ""); continue; }
       const text = (((j.candidates || [])[0] || {}).content || { parts: [] }).parts.map((p) => p.text || "").join("");
@@ -104,7 +113,7 @@ async function askGemini(src, item, audio) {
         questions: qs.slice(0, 5).map((q) => ({ q: String(q.q), options: q.options.map(String), answer: q.answer, explain: String(q.explain || "") })),
         model
       };
-    } catch (e) { lastErr = model + ": " + e.message; }
+    } catch (e) { lastErr = model + ": " + e.message; log(lastErr); }
   }
   throw new Error(lastErr || "no model worked");
 }
@@ -113,43 +122,45 @@ async function main() {
   let data = { updated: "", sources: {} };
   try { data = JSON.parse(fs.readFileSync(OUT, "utf8")); } catch (e) {}
   data.sources = data.sources || {};
-  if (!KEY) console.log("No GEMINI_API_KEY set: adding audio only, no questions.");
+  if (!KEY) log("No GEMINI_API_KEY set: adding audio only, no questions.");
   let changed = false;
   for (const src of SOURCES) {
     const list = (data.sources[src.id] && data.sources[src.id].episodes) || [];
     try {
-      const res = await fetch(src.feed, { headers: { "User-Agent": "german-practice-app/1.0 (daily listening)" } });
+      log(src.id + ": reading feed");
+      const res = await get(src.feed, { headers: { "User-Agent": "german-practice-app/1.0 (daily listening)" } }, 30);
       if (!res.ok) throw new Error("feed " + res.status);
       const item = parseFeed(await res.text())[0];
       if (!item) throw new Error("no episode with audio in feed");
       const id = src.id + "-" + item.pub.toISOString().slice(0, 16).replace(/[-:T]/g, "");
       const have = list.find((e) => e.id === id || e.audio === item.audio);
-      if (have && (have.questions.length || !KEY)) { console.log(src.id + ": already have " + item.title); continue; }
+      if (have && (have.questions.length || !KEY)) { log(src.id + ": already have " + item.title); continue; }
       const ep = have || {
         id, date: berlinDate(item.pub), published: item.pub.toISOString(), title: item.title,
         audio: item.audio, link: item.link, duration: item.duration, headline: "", summaryEn: "", transcript: "", questions: []
       };
       if (KEY) {
         try {
-          const ar = await fetch(item.audio);
+          log(src.id + ": downloading " + item.audio);
+          const ar = await get(item.audio, {}, 90);
           if (!ar.ok) throw new Error("audio " + ar.status);
           const buf = Buffer.from(await ar.arrayBuffer());
           if (buf.length > MAX_AUDIO) throw new Error("audio too large (" + Math.round(buf.length / 1048576) + " MB)");
           Object.assign(ep, await askGemini(src, item, buf));
-          console.log(src.id + ": " + ep.questions.length + " questions from " + ep.model);
-        } catch (e) { console.log(src.id + ": questions failed, keeping audio only. " + e.message); }
+          log(src.id + ": " + ep.questions.length + " questions from " + ep.model);
+        } catch (e) { log(src.id + ": questions failed, keeping audio only. " + e.message); }
       }
       if (!have) list.unshift(ep);
       data.sources[src.id] = { name: src.name, speed: src.speed, episodes: list.slice(0, KEEP) };
       changed = true;
     } catch (e) {
-      console.log(src.id + ": skipped. " + e.message);
+      log(src.id + ": skipped. " + e.message);
     }
   }
-  if (!changed) return console.log("Nothing new.");
+  if (!changed) return log("Nothing new.");
   data.updated = new Date().toISOString();
   fs.mkdirSync(path.dirname(OUT), { recursive: true });
   fs.writeFileSync(OUT, JSON.stringify(data, null, 1) + "\n");
-  console.log("Wrote " + OUT);
+  log("Wrote " + OUT);
 }
 main().catch((e) => { console.error(e); process.exit(1); });
