@@ -690,7 +690,12 @@
           (d ? '<span style="font-size:14px;color:var(--accent);font-weight:800">' + d.score + "/" + d.total + "</span>" : "") + "</button>";
       }).join("");
     }
+    // Keep the same audio player when the screen redraws (answering a question, showing the text),
+    // so the news keeps playing instead of starting again from the beginning.
+    var oldAudio = app.querySelector("audio.news-audio");
     setScreen(html + "</div>", false);
+    var newAudio = app.querySelector("audio.news-audio");
+    if (oldAudio && newAudio && oldAudio.getAttribute("src") === newAudio.getAttribute("src")) newAudio.parentNode.replaceChild(oldAudio, newAudio);
   }
   actions.listenPick = function (arg) {
     var p = arg.split(":"), qi = +p[0], oi = +p[1];
