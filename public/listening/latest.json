@@ -1,1 +1,157 @@
-{"updated": "", "sources": {}}
+{
+ "updated": "2026-12-20T15:08:20.522Z",
+ "sources": {
+  "ts100": {
+   "name": "Tagesschau in 100 Sekunden",
+   "speed": "Normal speed",
+   "episodes": [
+    {
+     "id": "ts100-202612200824",
+     "date": "2026-12-20",
+     "published": "2026-12-20T08:24:00.000Z",
+     "title": "tagesschau in 100 Sekunden",
+     "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1220/AU-20261220-0924-3500.mp3",
+     "link": "https://www.tagesschau.de/tagesschau_in_100_sekunden/audio-3667590.html",
+     "duration": "00:02:03",
+     "headline": "Tagesschau in 100 Sekunden",
+     "summaryEn": "The bulletin covers German coalition readiness, Israeli protests, an explosion in Serbia, heavy rain in Ecuador, and weekend Bundesliga results.",
+     "transcript": "Guten Tag, hier ist die Tagesschau in 100 Sekunden.\n\nÖzdemir drängt auf Kompromissbereitschaft bei möglichem AFD-Verbotsverfahren. Bund und Länder sollten bei der Prüfung eines Antrags nicht über das Ob, sondern über das Wie einer Zusammenarbeit sprechen, sagte Baden-Württembergs Ministerpräsident Kretschmann am Sonntag. Bundesinnenminister Dobrindt hält die vom Bundesrat beschlossene Arbeitsgruppe für den falschen Weg. Er setzt auf ein Experten-Gremium mit sechs Richtern.\n\nWieder Proteste in Israel gegen neue Regierung unter Premier Netanjahu. In Tel Aviv versammelten sich tausende Menschen, hunderte blockierten die Stadtautobahn und entzündeten Feuer. Es kam zu Ausschreitungen. Der frühere Premier Netanjahu rief seine Anhänger in einer Videoansprache auf, so lange zu demonstrieren, bis Eisenkots Koalition gestürzt sei.\n\nUS-Geheimdienste vermuten Moskau hinter Explosionskatastrophe in Serbien. Das berichtet die New York Times unter Berufung auf US-Regierungsvertreter. Bei der Explosion in einem Sprengstoffwerk südwestlich von Belgrad waren vergangenes Wochenende 16 Menschen getötet und mehr als 1700 verletzt worden. Viele umliegende Häuser wurden zerstört.\n\nTote nach schweren Regenferien in Ecuador. Mindestens 12 Menschen kamen ums Leben, zahlreiche weitere werden noch vermisst. Die extremen Niederschläge ließen Flüsse über die Ufer treten und lösten Erdrutsche aus. Erst vor wenigen Tagen hatte die Regierung wegen des Wetterphänomens El Niño den nationalen Notstand ausgerufen.\n\nDie Samstagspartien vom 14. Spieltag der Fußball-Bundesliga. Im Abendspiel schlägt Leipzig Dortmund 2:0. Zuvor spielten Leverkusen-Frankfurt 4:1, Augsburg-Paderborn 3:2, Mainz-Köln 2:2 und Elversberg-Hamburg 1:1.\n\nDas Wetter: Heute in der Osthälfte oft stark bewölkt und gebietsweise Regen, im Südosten anfangs gefrierender Regen möglich, sonst nur örtlich etwas Regen und neben dichten Wolken auch Sonnenschein. 2 bis 12 Grad.",
+     "questions": [
+      {
+       "q": "Wer drängt laut Kretschmann bei einem AFD-Verbotsverfahren auf das Wie statt das Ob?",
+       "options": [
+        "Bund und Länder",
+        "Die FDP",
+        "Das Bundesverfassungsgericht",
+        "Die Grünen"
+       ],
+       "answer": 0,
+       "explain": "Bund und Länder sollten laut Kretschmann über das Wie einer Zusammenarbeit sprechen."
+      },
+      {
+       "q": "Wo versammelten sich Tausende von Menschen zu Protesten gegen die Regierung Netanjahu?",
+       "options": [
+        "In Jerusalem",
+        "In Haifa",
+        "In Tel Aviv",
+        "In Beersheba"
+       ],
+       "answer": 2,
+       "explain": "In Tel Aviv versammelten sich tausende Menschen."
+      },
+      {
+       "q": "Wer vermutet Moskau hinter der Explosionskatastrophe in Serbien laut New York Times?",
+       "options": [
+        "US-Regierungsvertreter",
+        "Das serbische Parlament",
+        "Die EU-Kommission",
+        "Ukrainische Geheimdienste"
+       ],
+       "answer": 0,
+       "explain": "Die New York Times beruft sich auf US-Regierungsvertreter."
+      },
+      {
+       "q": "Welches Wetterphänomen führte zum ausgerufenen Notstand in Ecuador?",
+       "options": [
+        "La Niña",
+        "El Niño",
+        "Ein Orkan",
+        "Eine Hitzewelle"
+       ],
+       "answer": 1,
+       "explain": "Die Regierung rief wegen des Wetterphänomens El Niño den Notstand aus."
+      },
+      {
+       "q": "Wie endete das Bundesligaspiel zwischen Leipzig und Dortmund am Samstagabend?",
+       "options": [
+        "2:1",
+        "1:1",
+        "0:0",
+        "2:0"
+       ],
+       "answer": 3,
+       "explain": "Im Abendspiel schlug Leipzig Dortmund mit 2:0."
+      }
+     ],
+     "model": "gemini-flash-lite-latest"
+    }
+   ]
+  },
+  "dw": {
+   "name": "DW Langsam gesprochene Nachrichten",
+   "speed": "Slower",
+   "episodes": [
+    {
+     "id": "dw-202612181023",
+     "date": "2026-12-18",
+     "published": "2026-12-18T10:23:00.000Z",
+     "title": "18.12.2026 – Langsam Gesprochene Nachrichten",
+     "audio": "https://radiodownloaddw-a.akamaihd.net/Events/podcasts/de/2288_DKpodcast_lgn_de/AAA31933_2-podcast-2288-80261090.mp3",
+     "link": "https://learngerman.dw.com/de/18-12-2026-langsam-gesprochene-nachrichten/a-80261090?maca=de-DKpodcast_lgn_de-2288-xml-mrss",
+     "duration": "09:17",
+     "headline": "US-Kongress kippt Trump-Veto zu Epstein",
+     "summaryEn": "The US Congress overrides Trump's Epstein-related veto, Germany and Israel expand defense ties, and the UK prime minister plans major parliamentary changes.",
+     "transcript": "Freitag, 18. Dezember 2026, 9 Uhr in Deutschland.\n\nUS-Kongress kippt Trumps Veto gegen Epstein-Gesetz.\nDer US-Kongress hat mit überwältigender Mehrheit das Veto von Präsident Donald Trump gegen ein Gesetz zur Freigabe weiterer Akten über den verstorbenen Sexualstraftäter Jeffrey Epstein überstimmt.\nIn beiden Parlamentskammern wurde die erforderliche Zwei-Drittel-Mehrheit deutlich übertroffen.\nErstmals in Trumps zweiter Amtszeit kippte der Kongress damit ein Veto des Präsidenten.\nDas Gesetz erleichtert unter anderem Epstein-Opfern gegen die rechtswidrige Geheimhaltung von Dokumenten zu klagen.\nUS-Justizminister Todd Blanche drohte seinerseits mit einer Klage gegen das Gesetz.\nEr stellte sich damit hinter Trump, der die Vorlage als verfassungswidrig bezeichnet hatte.\n\nDeutschland und Israel vertiefen ihre Rüstungskooperation.\nDeutschland und Israel haben einen milliardenschweren Vertrag über die Lieferung von Präzisions- und Übungsraketen für die Bundeswehr geschlossen.\nDas Gesamtvolumen beläuft sich nach Angaben des israelischen Verteidigungsministeriums auf rund 4,6 Milliarden Euro.\nEs handelt sich demnach um eines der größten Rüstungsexportgeschäfte Israels.\nDie Vereinbarung sieht zunächst die Lieferung von Raketen aus Israel und anschließend den Aufbau einer gemeinsamen Produktion der Rüstungsunternehmen Elbit und Deal in Deutschland vor.\nBeide Staaten bauen damit ihre Rüstungskooperation weiter aus.\nDeutschland hat bereits das israelische Raketenabwehrsystem Arrow für insgesamt rund 5,7 Milliarden Euro bestellt.\n\nBurnham plant grundlegende Reform des britischen Parlaments.\nDer britische Premierminister Andy Burnham will das nicht gewählte Oberhaus des Parlaments – das House of Lords – durch einen gewählten Senat ersetzen.\nDies kündigte er bei der Vorstellung seines Zehn-Jahres-Plans für Großbritannien im Parlament an.\nMit einem Senat der Nationen und Regionen solle die Macht im Land breiter verteilt werden.\nDas Unterhaus solle weiterhin Vorrang haben.\nDie Zusammensetzung des Senats soll sich aus den Ergebnissen der nächsten Parlamentswahl ergeben, die spätestens 2029 stattfindet.\nDem Oberhaus gehören rund 800 Mitglieder an.\nBurnhams Plan sieht auch Maßnahmen gegen die Wohnungsnot, günstigere Verkehrsmittel und eine stärkere Kontrolle der Wasserversorgung vor.\n\nMaduro fordert Einstellung des Verfahrens in den USA.\nDer von den USA entmachtete venezolanische Staatschef Nicolás Maduro ist erneut vor einem Gericht in New York erschienen.\nSeine Anwälte forderten die Einstellung des Verfahrens und beriefen sich auf die Immunität Maduros und seiner Ehefrau Cilia Flores.\nDie Staatsanwaltschaft wies diese Argumentation zurück.\nDie zuständige Bundesrichterin kündigte eine Entscheidung zu einem späteren Zeitpunkt an.\nMaduro und Flores sind unter anderem wegen Drogenterrorismus angeklagt.\nIhnen wird eine Zusammenarbeit mit Drogenkartellen vorgeworfen.\nBeide plädieren auf nicht schuldig.\nDer Prozess soll im Juni 2027 beginnen.\nMaduro war im Januar durch einen US-Militäreinsatz gestürzt und in die USA gebracht worden.\n\nLebenslanges Berufsverbot für Kinderarzt nach Missbrauchsurteil.\nDas Landgericht Potsdam hat einen Kinderarzt wegen des sexuellen Missbrauchs von 70 Kindern und Jugendlichen zu zwölf Jahren Haft verurteilt.\nZudem ordnete das Gericht eine anschließende Sicherungsverwahrung an und verhängte ein lebenslanges Berufsverbot.\nDer 46 Jahre alte Mediziner, der die Vorwürfe zu einem großen Teil eingeräumt hatte, wurde unter anderem wegen schwerer Vergewaltigung sowie der Herstellung von Kinderpornographie schuldig gesprochen.\nBei den Betroffenen handelte es sich um Patienten des Arztes.\nDie Taten ereigneten sich zwischen 2016 und 2025, vor allem in einer Klinik mit Standorten in Rathenow und Nauen.\nAuch bei Besuchen in Kindertagesstätten missbrauchte der Arzt Kinder.\n\nEZB verschärft Kampf gegen die Inflation.\nDie Europäische Zentralbank (EZB) hat zum dritten Mal in diesem Jahr die Leitzinsen erhöht.\nDer für Banken und Sparer wichtige Einlagenzins steigt von 2,5 auf 2,75 Prozent.\nDie Notenbank reagiert damit auf die anhaltend hohe Inflation im Euroraum infolge des durch den Iran-Krieg ausgelösten Ölpreis-Schocks.\nDieser habe seine volle Wirkung noch nicht entfaltet, erklärte die EZB.\nIm November lag die Teuerungsrate bei 3,7 Prozent und damit deutlich über dem Inflationsziel der Notenbank von 2 Prozent.\nHöhere Zinsen verteuern Kredite und können so die Nachfrage und den Preisanstieg dämpfen;\nzugleich besteht die Gefahr, dass die höheren Finanzierungskosten die Konjunktur im Euroraum belasten.\nSoweit die Meldungen vom 18.12.2026.",
+     "questions": [
+      {
+       "q": "Welches Gesetz wurde vom US-Kongress verabschiedet?",
+       "options": [
+        "Ein Gesetz zur Freigabe von Epstein-Akten",
+        "Ein Gesetz zur Reform der US-Wahlen",
+        "Ein Gesetz zur Senkung der Steuern",
+        "Ein Gesetz zur Reform des Militärs"
+       ],
+       "answer": 0,
+       "explain": "Der Kongress stimmte für die Freigabe weiterer Akten über Jeffrey Epstein."
+      },
+      {
+       "q": "Wie hoch ist das Gesamtvolumen des Rüstungsvertrags zwischen Deutschland und Israel?",
+       "options": [
+        "Etwa 1,2 Milliarden Euro",
+        "Etwa 4,6 Milliarden Euro",
+        "Etwa 7,5 Milliarden Euro",
+        "Etwa 10,2 Milliarden Euro"
+       ],
+       "answer": 1,
+       "explain": "Das Gesamtvolumen beläuft sich auf rund 4,6 Milliarden Euro."
+      },
+      {
+       "q": "Welches britische Parlamentsorgan möchte Andy Burnham ersetzen?",
+       "options": [
+        "Das gesamte Parlament",
+        "Das Unterhaus",
+        "Das Kabinett",
+        "Das Oberhaus"
+       ],
+       "answer": 3,
+       "explain": "Burnham will das Oberhaus durch einen gewählten Senat ersetzen."
+      },
+      {
+       "q": "In welchen Städten befanden sich hauptsächlich die Standorte der Klinik des verurteilten Kinderarztes?",
+       "options": [
+        "Berlin und Hamburg",
+        "München und Köln",
+        "Rathenow und Nauen",
+        "Frankfurt und Stuttgart"
+       ],
+       "answer": 2,
+       "explain": "Die Taten fanden vor allem in Rathenow und Nauen statt."
+      },
+      {
+       "q": "Wie stark wurde der Einlagenzins der EZB im Dezember erhöht?",
+       "options": [
+        "Um 0,25 Prozentpunkte",
+        "Um 0,50 Prozentpunkte",
+        "Um 0,75 Prozentpunkte",
+        "Um 1,00 Prozentpunkt"
+       ],
+       "answer": 0,
+       "explain": "Der Einlagenzins stieg von 2,5 auf 2,75 Prozent, also um 0,25 Prozentpunkte."
+      }
+     ],
+     "model": "gemini-flash-lite-latest"
+    }
+   ]
+  }
+ }
+}
