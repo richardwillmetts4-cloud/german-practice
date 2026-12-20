@@ -42,6 +42,7 @@
     today: '<svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z"/></svg>',
     topics: '<svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>',
     idioms: '<svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg>',
+    listen: '<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 18v-6a9 9 0 0 1 18 0v6"/><path d="M21 19a2 2 0 0 1-2 2h-1v-7h3zM3 19a2 2 0 0 0 2 2h1v-7H3z"/></svg>',
     progress: '<svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V11M10 20V5M16 20v-6M2 20h20"/></svg>'
   };
 
@@ -82,7 +83,7 @@
   var prog = null;   // progress object for current user
 
   function blankProgress(name) {
-    return { name: name, level: "A2", placed: false, done: {}, srs: {}, days: [], idioms: {}, speaking: false, updated: 0 };
+    return { name: name, level: "A2", placed: false, done: {}, srs: {}, days: [], idioms: {}, listening: {}, speaking: false, updated: 0 };
   }
   function loadProgress(name) {
     var p = lsGet("gp_progress_" + userKey(name), null) || blankProgress(name);
@@ -291,6 +292,10 @@
       html += '<button class="card card-link" data-act="review" type="button"><span class="tile-ico">' + ICON.cards + "</span>" +
         '<span class="grow"><span style="display:block;font-size:19px;font-weight:800">Review your words</span>' +
         '<span class="soft" style="font-size:15px">' + (due ? due + (due === 1 ? " word is" : " words are") + " ready to practise" : Object.keys(prog.srs).length ? "All done for today. Well done!" : "Words from your lessons appear here") + "</span></span>" +
+        '<span class="soft">' + ICON.chevron + "</span></button>";
+      html += '<button class="card card-link" data-act="listening" type="button"><span class="tile-ico teal">' + ICON.listen + "</span>" +
+        '<span class="grow"><span style="display:block;font-size:19px;font-weight:800">Daily listening</span>' +
+        '<span class="soft" style="font-size:15px">Today\'s news in German, then 5 questions</span></span>' +
         '<span class="soft">' + ICON.chevron + "</span></button>";
       html += weekCard() + '<p class="soft center" style="font-size:14px;margin:0">' + doneCount + " of " + topics.length + " " + esc(prog.level) + " topics done</p></div>";
       setScreen(html, true);
@@ -599,6 +604,108 @@
       idiomPick = o; prog.idioms[todayStr()] = { pick: o, ok: o === it.meaning };
       markActiveToday(); saveProgress(); renderIdioms();
     });
+  };
+
+  // ---------- daily listening (news audio + questions, refreshed every morning) ----------
+  var LS = null; // { data, source, id, picks }
+  var LISTEN_ORDER = ["ts100", "dw"];
+  function loadListening() {
+    return fetch("listening/latest.json?t=" + Date.now(), { cache: "no-store" })
+      .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
+      .then(function (d) { lsSet("gp_c_listening", d); return d; })
+      .catch(function () { return lsGet("gp_c_listening", { sources: {} }); });
+  }
+  actions.listening = function () {
+    setScreen('<div class="loading">Getting today\'s news…</div>', false);
+    loadListening().then(function (d) {
+      var src = LISTEN_ORDER.filter(function (k) { return d.sources && d.sources[k] && d.sources[k].episodes.length; })[0] || "ts100";
+      LS = { data: d, source: src, id: null, picks: {}, showText: false };
+      renderListening();
+    });
+  };
+  actions.listenSource = function (k) { LS.source = k; LS.id = null; LS.picks = {}; LS.showText = false; renderListening(); };
+  actions.listenEpisode = function (id) { LS.id = id; LS.picks = {}; LS.showText = false; renderListening(); };
+  actions.listenText = function () { LS.showText = !LS.showText; renderListening(true); };
+  actions.closeListening = function () { LS = null; tab = "today"; route(); };
+  function niceDate(str) {
+    var p = String(str || "").split("-"); if (p.length < 3) return str || "";
+    var d = new Date(+p[0], +p[1] - 1, +p[2]);
+    if (str === todayStr()) return "Today";
+    if (str === addDays(todayStr(), -1)) return "Yesterday";
+    return d.toLocaleDateString("en-GB", { weekday: "long", day: "numeric", month: "long" });
+  }
+  function renderListening(keepScroll) {
+    if (!keepScroll) window.scrollTo(0, 0);
+    var sources = LS.data.sources || {};
+    var top = '<div class="stack"><div class="row"><button class="icon-btn" data-act="closeListening" aria-label="Close" type="button">' + ICON.close + '</button><h1 class="grow">Daily listening</h1></div>';
+    var seg = '<div class="segment two">' + LISTEN_ORDER.map(function (k) {
+      return '<button class="seg-btn' + (LS.source === k ? " active" : "") + '" data-act="listenSource" data-arg="' + k + '" type="button">' + (k === "ts100" ? "Normal speed" : "Slower") + "</button>";
+    }).join("") + "</div>";
+    var s = sources[LS.source], eps = (s && s.episodes) || [];
+    if (!eps.length) {
+      return setScreen(top + seg + '<div class="card center" style="font-size:19px;font-weight:700;padding:30px 18px">Today\'s news is not ready yet. Please look again later.</div>' +
+        '<button class="btn btn-primary" data-act="closeListening" type="button">Back to Today</button></div>', false);
+    }
+    var ep = eps.filter(function (e) { return e.id === LS.id; })[0] || eps[0];
+    LS.id = ep.id;
+    var done = prog.listening && prog.listening[ep.id];
+    var html = top + seg +
+      '<div class="hero"><span class="eyebrow">' + esc(niceDate(ep.date)) + " · " + esc(s.name) + "</span>" +
+      '<span class="hero-title">' + esc(ep.headline || ep.title) + "</span>" +
+      (ep.summaryEn ? "<p>" + esc(ep.summaryEn) + "</p>" : "") +
+      '<audio class="news-audio" controls preload="none" src="' + esc(ep.audio) + '"></audio></div>' +
+      '<p class="soft" style="margin:0">Press play and listen once or twice. Then answer the questions below. You can listen again at any time.</p>';
+    if (ep.transcript) {
+      html += '<button class="btn btn-outline" style="border-width:1px;border-color:var(--border)" data-act="listenText" type="button">' + (LS.showText ? "Hide the text" : "Show the text") + "</button>" +
+        (LS.showText ? '<div class="card explain">' + paras(ep.transcript) + "</div>" : "");
+    }
+    var qs = ep.questions || [];
+    if (!qs.length) {
+      html += '<div class="card">Questions for this news are not ready yet. You can still listen' + (ep.link ? ', or <a href="' + esc(ep.link) + '" target="_blank" rel="noopener">read it on the website</a>' : "") + ".</div>";
+    } else {
+      var answered = 0, right = 0;
+      html += "<h2>Questions</h2>" + qs.map(function (q, qi) {
+        var picked = LS.picks[qi];
+        if (picked != null) { answered++; if (picked === q.answer) right++; }
+        return '<div class="question"><span class="q-kind">Question ' + (qi + 1) + " of " + qs.length + '</span><span class="q-text">' + esc(q.q) + "</span></div>" +
+          '<div class="stack" style="gap:10px">' + q.options.map(function (o, oi) {
+            var cls = "option";
+            if (picked != null && oi === q.answer) cls += " correct"; else if (picked === oi) cls += " wrong";
+            return '<button class="' + cls + '" type="button" data-act="listenPick" data-arg="' + qi + ":" + oi + '"' + (picked != null ? " disabled" : "") + ">" + esc(o) + "</button>";
+          }).join("") + "</div>" +
+          (picked != null ? '<div class="feedback ' + (picked === q.answer ? "good" : "bad") + '"><b class="big">' + (picked === q.answer ? "Richtig!" : "Not quite. The answer is: " + esc(q.options[q.answer])) + "</b>" + (q.explain ? "<span>" + esc(q.explain) + "</span>" : "") + "</div>" : "");
+      }).join("");
+      if (answered === qs.length) {
+        html += '<div class="card center stack" style="gap:6px"><div class="done-big">' + right + " / " + qs.length + "</div><b style=\"font-size:19px\">" +
+          (right === qs.length ? "Ausgezeichnet! Every answer right." : right >= qs.length / 2 ? "Gut gemacht! Well done." : "Good effort! Try listening once more.") + "</b></div>";
+      } else if (done) {
+        html += '<p class="soft center" style="margin:0">You scored ' + done.score + " / " + done.total + " on this one before.</p>";
+      }
+    }
+    var others = eps.filter(function (e) { return e.id !== ep.id; }).slice(0, 7);
+    if (others.length) {
+      html += '<h2 style="margin-top:6px">Earlier news</h2>' + others.map(function (e) {
+        var d = prog.listening && prog.listening[e.id];
+        return '<button class="topic-row" data-act="listenEpisode" data-arg="' + esc(e.id) + '" type="button"><span class="check' + (d ? " done" : "") + '">' + (d ? "✓" : ICON.listen) + '</span><span class="grow">' + esc(niceDate(e.date)) + '<small class="soft" style="display:block;font-size:15px;font-weight:600">' + esc(e.headline || e.title) + "</small></span>" +
+          (d ? '<span style="font-size:14px;color:var(--accent);font-weight:800">' + d.score + "/" + d.total + "</span>" : "") + "</button>";
+      }).join("");
+    }
+    setScreen(html + "</div>", false);
+  }
+  actions.listenPick = function (arg) {
+    var p = arg.split(":"), qi = +p[0], oi = +p[1];
+    if (LS.picks[qi] != null) return;
+    LS.picks[qi] = oi;
+    var eps = LS.data.sources[LS.source].episodes, ep = eps.filter(function (e) { return e.id === LS.id; })[0];
+    var qs = ep.questions;
+    if (Object.keys(LS.picks).length === qs.length) {
+      var right = qs.filter(function (q, i) { return LS.picks[i] === q.answer; }).length;
+      prog.listening = prog.listening || {};
+      prog.listening[ep.id] = { score: right, total: qs.length, date: todayStr() };
+      var keys = Object.keys(prog.listening); if (keys.length > 120) keys.sort().slice(0, keys.length - 120).forEach(function (k) { delete prog.listening[k]; });
+      markActiveToday(); saveProgress();
+    }
+    renderListening(true);
   };
 
   // ---------- progress ----------
