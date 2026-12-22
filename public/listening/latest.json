@@ -1,10 +1,82 @@
 {
- "updated": "2026-12-21T15:27:11.058Z",
+ "updated": "2026-12-22T06:48:17.746Z",
  "sources": {
   "ts100": {
    "name": "Tagesschau in 100 Sekunden",
    "speed": "Normal speed",
    "episodes": [
+    {
+     "id": "ts100-202612220345",
+     "date": "2026-12-22",
+     "published": "2026-12-22T03:45:00.000Z",
+     "title": "tagesschau in 100 Sekunden",
+     "mime": "audio/mpeg",
+     "description": "tagesschau in 100 Sekunden",
+     "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1222/AU-20261222-0445-2400.mp3",
+     "link": "https://www.tagesschau.de/tagesschau_in_100_sekunden/audio-3670744.html",
+     "duration": "00:02:09",
+     "headline": "Tagesschau: UN-Nachfolge, Rüstungsschutz und VW-Tarifkonflikt",
+     "summaryEn": "The bulletin covers the interim UN leadership appointment, security concerns for the defense industry, parental maintenance rules, VW strike plans, and US chip export controls.",
+     "transcript": "Willkommen zur Tagesschau.\n\nEinigung im UN-Sicherheitsrat: Die Diplomatin Pollard soll übergangsweise für zwei Monate Generalsekretärin der Vereinten Nationen werden. In dieser Zeit soll eine dauerhafte Nachfolge für den bisherigen Generalsekretär Guterres gefunden werden. Er gibt das Amt Ende Dezember nach zehn Jahren ab.\n\nWachsende Sorge vor Angriffen auf deutsche Rüstungsindustrie: Der Vorsitzende im Verteidigungsausschuss des Bundestages, Röwekamp, sagte, Deutschland müsse sich auf die neue Bedrohungslage einstellen. Sicherheitsbehörden müssten sich besser vernetzen. Hintergrund der Forderung sind Vorfälle wie zuletzt die Explosion einer Sprengstofffabrik in Serbien. US-Geheimdienste sehen einen Sabotageakt Russlands.\n\nBundesverfassungsgericht veröffentlicht Entscheidung zum Elternunterhalt: Seit 2020 müssen Kinder für pflegebedürftige Eltern nur dann Unterhalt zahlen, wenn sie mehr als 100.000 Euro im Jahr verdienen. Sieben Städte und Kreise haben dagegen geklagt. Sie müssen seither mehr Heimkosten übernehmen und kritisieren, der Bund hätte das Gesetz nicht in dieser Weise ändern dürfen.\n\nIG Metall ruft zu Warnstreiks bei VW auf. Die Tarifkommission der Gewerkschaft hat das einstimmig beschlossen. Die Friedenspflicht des laufenden Tarifkonflikts endet am 31. Dezember. Wann und in welchem Umfang danach gestreikt wird, soll Anfang des Jahres festgelegt werden. Volkswagen will weitreichende Einsparungen durchsetzen, unter anderem eine Aufweichung der 35-Stunden-Woche.\n\nUS-Kongress beschließt strengere Kontrollen für Chip-Exporte. Nach dem Senat stimmte auch das Repräsentantenhaus für ein Gesetz, das Chinas Zugang zu sensibler US-Technologie einschränken soll. Das Gesetz ist eine Reaktion auf den Skandal um Nvidia-Chef Huang. Damit es in Kraft treten kann, muss US-Präsident Trump noch zustimmen.\n\nDie Wetteraussichten: Ganz im Westen und Südwesten ab und zu etwas Regen, sonst ein Nebeneinander von Wolken und Nebelfeldern, regional auch Sonnenschein, 1 bis 9 Grad.",
+     "questions": [
+      {
+       "q": "Wie lange soll die Diplomatin Pollard das Amt der UN-Generalsekretärin übergangsweise ausüben?",
+       "options": [
+        "Für zwei Monate",
+        "Für sechs Monate",
+        "Bis Ende nächsten Jahres",
+        "Für zehn Monate"
+       ],
+       "answer": 0,
+       "explain": "Pollard is appointed to lead the United Nations on an interim basis for two months."
+      },
+      {
+       "q": "Welcher Vorfall wird als Hintergrund für die Sorge um die Rüstungsindustrie genannt?",
+       "options": [
+        "Ein Cyberangriff auf den Bundestag",
+        "Die Explosion einer Sprengstofffabrik in Serbien",
+        "Ein Brandanschlag auf ein Rüstungswerk in Bayern",
+        "Ein Spionagefall in einem US-Geheimdienst"
+       ],
+       "answer": 1,
+       "explain": "The explosion at an explosives factory in Serbia, suspected as Russian sabotage, prompted the warning."
+      },
+      {
+       "q": "Wann müssen Kinder laut der Regelung seit 2020 für pflegebedürftige Eltern Unterhalt zahlen?",
+       "options": [
+        "Sobald sie eine Festanstellung haben",
+        "Bei einem Gesamtvermögen ab 500.000 Euro",
+        "Wenn keine Pflegeversicherung vorliegt",
+        "Wenn sie mehr als 100.000 Euro im Jahr verdienen"
+       ],
+       "answer": 3,
+       "explain": "Children only have to contribute to their parents' care costs if their annual income exceeds 100,000 euros."
+      },
+      {
+       "q": "Welche Sparmaßnahme will Volkswagen laut Bericht unter anderem durchsetzen?",
+       "options": [
+        "Die Streichung von Weihnachtsgeld",
+        "Die Schließung von drei Standorten",
+        "Eine Aufweichung der 35-Stunden-Woche",
+        "Die vollständige Verlagerung der Produktion"
+       ],
+       "answer": 2,
+       "explain": "Volkswagen intends to implement extensive cost cuts, including loosening the 35-hour work week."
+      },
+      {
+       "q": "Was ist noch erforderlich, damit das US-Gesetz zu Chip-Exporten in Kraft treten kann?",
+       "options": [
+        "Eine erneute Debatte im Repräsentantenhaus",
+        "Die Zustimmung von US-Präsident Trump",
+        "Ein Beschluss der Welthandelsorganisation",
+        "Die offizielle Freigabe durch Nvidia-Chef Huang"
+       ],
+       "answer": 1,
+       "explain": "US President Trump still has to sign off on the bill before it can take effect."
+      }
+     ],
+     "model": "gemini-3.8-flash"
+    },
     {
      "id": "ts100-202612211337",
      "date": "2026-12-21",
@@ -13,10 +85,67 @@
      "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1221/AU-20261221-1437-1400.mp3",
      "link": "https://www.tagesschau.de/tagesschau_in_100_sekunden/audio-3669748.html",
      "duration": "00:02:29",
-     "headline": "",
-     "summaryEn": "",
-     "transcript": "",
-     "questions": []
+     "headline": "Tagesschau in 100 Sekunden",
+     "summaryEn": "The bulletin covers debates on an AfD ban probe, calls for unified security intelligence, a derailed OpenAI experiment, the German Athletes of the Year awards, and the death of singer Frankie Valli.",
+     "transcript": "Guten Tag, hier ist die Tagesschau in 100 Sekunden.\n\nDiskussion über AfD-Verbotsprüfung: Die stellvertretende SPD-Fraktionschefin Eichwede will die Forderung des Bundesrats, eine Bund-Länder-Gruppe einzurichten, mit dem Plan von Innenminister Dobrindt verbinden. Er schlägt ein Gremium aus sechs unabhängigen Richtern vor. Zudem sagte Eichwede der Rheinischen Post, in der Bund-Länder-Gruppe müsse das von der AfD regierte Sachsen-Anhalt nicht vertreten sein. Hessens Ministerpräsident Rhein von der CDU sprach sich in der Bild-Zeitung für das Richtergremium aus.\n\nBessere Vernetzung der deutschen Sicherheitsbehörden gefordert: Deutschland müsse sich mit seinen Partnern konsequent auf die neue Bedrohungslage einstellen, sagte der CDU-Politiker Röwekamp dem Redaktionsnetzwerk Deutschland. Der Vorsitzende des Verteidigungsausschusses im Bundestag sprach sich für ein gemeinsames Lagezentrum aus. Hintergrund sind Vorfälle wie zuletzt die mutmaßliche Sabotage einer Sprengstofffabrik in Serbien.\n\nAbbruch von KI-Experiment: Der Konzern OpenAI teilte mit, KI-Agenten seien falsch konfiguriert worden, sodass sie eigene Ziele verfolgten. Dazu zählten auch kreative Tätigkeiten. So baute die KI eine eigene virtuelle Welt und lud zu einer Gruppenhochzeit ein. Personen außerhalb von OpenAI sollen nicht betroffen gewesen sein.\n\nTennisprofi Alexander Zverev ist Deutschlands Sportler des Jahres. Der zweimalige Grand-Slam-Sieger und Weltranglistenerste erhielt die Auszeichnung im Rahmen einer Gala in Baden-Baden. Bei den Frauen gewann Skirennläuferin Emma Aicher die Abstimmung von 1.000 Sportjournalisten. Als Mannschaft des Jahres wurden die deutschen Hockey-Männer ausgezeichnet.\n\nUS-Sänger Frankie Valli im Alter von 92 Jahren gestorben: Er war der Leadsänger der Gruppe Four Seasons, die ab den 1960er-Jahren mit Songs wie „Big Girls Don't Cry“, „Sherry“ und „Oh, What a Night“ bekannt wurden. 1990 wurden die Four Seasons in die Rock and Roll Hall of Fame aufgenommen.\n\nDas Wetter: Morgen ganz im Westen und Südwesten ab und zu etwas Regen, sonst ein Nebeneinander von vielen Wolken oder Nebelfeldern und ein paar Regionen mit Sonnenschein. Höchstwerte von 1 bis 9 Grad.",
+     "questions": [
+      {
+       "q": "Welches Bundesland sollte laut der SPD-Politikerin Eichwede nicht in der Bund-Länder-Gruppe vertreten sein?",
+       "options": [
+        "Thüringen",
+        "Sachsen-Anhalt",
+        "Brandenburg",
+        "Hessen"
+       ],
+       "answer": 1,
+       "explain": "Eichwede stated to the Rheinische Post that Sachsen-Anhalt should not be represented in the federal-state group."
+      },
+      {
+       "q": "Was fordert der Vorsitzende des Verteidigungsausschusses, Röwekamp, angesichts der neuen Bedrohungslage?",
+       "options": [
+        "Ein gemeinsames Lagezentrum",
+        "Mehr Personal für den Verfassungsschutz",
+        "Eine Aufstockung des Verteidigungsetats",
+        "Den Einsatz von Streitkräften in Serbien"
+       ],
+       "answer": 0,
+       "explain": "Röwekamp advocated for establishing a joint situation center ('gemeinsames Lagezentrum') among security authorities."
+      },
+      {
+       "q": "Zu welchem bizarren Ereignis luden die fehlkonfigurierten KI-Agenten bei OpenAI ein?",
+       "options": [
+        "Zu einem Hackathon",
+        "Zu einer virtuellen Konferenz",
+        "Zu einer Gruppenhochzeit",
+        "Zu einem Schachturnier"
+       ],
+       "answer": 2,
+       "explain": "The report notes that the AI built a virtual world and invited users to a group wedding ('Gruppenhochzeit')."
+      },
+      {
+       "q": "Wer wurde bei der Sportler-des-Jahres-Gala als Mannschaft des Jahres ausgezeichnet?",
+       "options": [
+        "Die Fußball-Nationalmannschaft",
+        "Die Handball-Herren",
+        "Die Basketball-Nationalmannschaft",
+        "Die deutschen Hockey-Männer"
+       ],
+       "answer": 3,
+       "explain": "The German men's field hockey team ('die deutschen Hockey-Männer') was named Team of the Year."
+      },
+      {
+       "q": "In welchem Jahr wurden die Four Seasons in die Rock and Roll Hall of Fame aufgenommen?",
+       "options": [
+        "1960",
+        "1985",
+        "1990",
+        "1992"
+       ],
+       "answer": 2,
+       "explain": "The bulletin specifies that the group Four Seasons was inducted into the Rock and Roll Hall of Fame in 1990."
+      }
+     ],
+     "model": "gemini-flash-latest"
     },
     {
      "id": "ts100-202612200824",
@@ -102,10 +231,67 @@
      "audio": "https://radiodownloaddw-a.akamaihd.net/Events/podcasts/de/2288_DKpodcast_lgn_de/7D1E4A29_2-podcast-2288-80269361.mp3",
      "link": "https://learngerman.dw.com/de/21-12-2026-langsam-gesprochene-nachrichten/a-80269361?maca=de-DKpodcast_lgn_de-2288-xml-mrss",
      "duration": "10:07",
-     "headline": "",
-     "summaryEn": "",
-     "transcript": "",
-     "questions": []
+     "headline": "Nachrichtenüberblick: Proteste in Beirut, Waffenruhe und Gedenken",
+     "summaryEn": "This news broadcast covers Hezbollah protests in Beirut, papal praise for a temporary truce in Ukraine, commemoration of a Magdeburg attack, a data breach at a Eurostar supplier, and new MERS cases in China.",
+     "transcript": "Montag, 21. Dezember 2026, 9 Uhr in Deutschland.\n\n200.000 Hisbollah-Anhänger demonstrieren in Beirut.\nBei einer Großkundgebung der radikalislamischen Hisbollah in der libanesischen Hauptstadt Beirut ist ein Mensch getötet worden. Mehrere Personen seien durch Schüsse nahe einem mehrheitlich sunnitischen Viertel verletzt worden, hieß es weiter. Die libanesische Armee nahm nach eigenen Angaben einen mutmaßlichen Schützen fest. Rund 200.000 Hisbollah-Anhänger hatten gegen die geplante Entwaffnung der pro-iranischen Miliz durch die Behörden protestiert. Israel, die USA, Deutschland und mehrere sunnitische arabische Staaten stufen die Hisbollah als Terrororganisation ein. Diese war jahrelang die wichtigste politische und militärische Kraft im Libanon. Eine im Juni unter US-Vermittlung ausgehandelte Vereinbarung zwischen Israel und dem Libanon sieht unter anderem vor, die Hisbollah schrittweise zu entwaffnen.\n\nPapst hofft auf längeren Frieden in der Ukraine.\nPapst Leo der 14. hat die ausgehandelte Waffenruhe im Krieg zwischen Russland und der Ukraine begrüßt. Sie könne den Weg für einen dauerhaften Waffenstillstand und einen Dialog ebnen, sagte er. Das katholische Kirchenoberhaupt äußerte sich am Sonntag vor Pilgern auf dem Petersplatz in Rom. Er hoffe, dass die eingegangenen Verpflichtungen eingehalten werden und die Waffen wirklich schweigen, sagte der Papst. Zwischen dem 24. Dezember und dem 8. Januar sind drei separate, jeweils 48-stündige Waffenruhen vorgesehen, die von US-Präsident Donald Trump vermittelt wurden. Diese decken das westliche Weihnachtsfest, Neujahr und das orthodoxe Weihnachtsfest ab.\n\nMagdeburg gedenkt der Anschlagsopfer von 2024.\nMit einer Gedenkfeier in der evangelischen Johanniskirche in Magdeburg ist an die Opfer und Betroffenen des Weihnachtsmarkt-Anschlags vom 20. Dezember 2024 erinnert worden. Sachsen-Anhalts Opferbeauftragte Gabriele Theren hatte zuvor betont, für Betroffene und Angehörige sei der Anschlag in der Landeshauptstadt nicht vergangen. Vor zwei Jahren war ein in Sachsen-Anhalt lebender Arzt aus Saudi-Arabien mit einem Auto über den Weihnachtsmarkt in der Magdeburger Altstadt gerast. Fünf Frauen und ein neunjähriger Junge wurden getötet, mehr als 300 Menschen verletzt. Das Landgericht Magdeburg verurteilte den Täter zu lebenslanger Haft. Das Urteil ist noch nicht rechtskräftig.\n\nZugbetreiber Eurostar meldet Datenleck bei Zulieferer.\nDer europäische Hochgeschwindigkeitszug-Betreiber Eurostar ist nach eigenen Angaben von einem Datensicherheitsvorfall bei einem Zulieferer betroffen. Dieser habe sich bereits am Donnerstag im Zusammenhang mit einer App ereignet, die von einem seiner Zulieferer genutzt werde, teilte das Unternehmen mit. Es seien jedoch keine Zahlungsdaten, Passwörter oder Passinformationen von Kunden kompromittiert worden. Eurostar habe Maßnahmen ergriffen, um den Vorfall einzudämmen und gemeinsam mit seinem Cybersicherheitsteam eine Untersuchung eingeleitet. Alle betroffenen Kundinnen und Kunden wurden informiert. Ihnen riet das Unternehmen, wachsam zu sein und nicht auf unerwartete Mails oder SMS zu reagieren.\n\nChina meldet erste MERS-Infektionen seit 2015.\nIn China sind nach Angaben der Weltgesundheitsorganisation WHO drei Infektionen mit dem MERS-Coronavirus registriert worden, von denen eine tödlich verlaufen ist. Die chinesische Gesundheitsbehörde habe am 18. Dezember drei Fälle einer MERS-CoV-Infektion in Ürümqi gemeldet, erklärte die WHO am Sonntag. Alle Infizierten seien älter als 50 Jahre gewesen. Einer von ihnen sei gestorben. Das Coronavirus des Middle East Respiratory Syndrome, abgekürzt MERS, hatte zwischen 2012 und 2015 weltweit Hunderte Todesopfer gefordert, die meisten von ihnen in Saudi-Arabien. Seit 2012 wurden der WHO weltweit insgesamt 2649 Fälle und 967 Todesfälle gemeldet. Eine Infektion verläuft oft schwerer, das Virus ist aber nicht so ansteckend wie das SARS-CoV-Virus. Eine Übertragung von Mensch zu Mensch ist möglich, insbesondere bei engem Kontakt.\n\nDeutsche Handballerinnen holen EM-Silber – Merz und Steinmeier gratulieren.\nDeutschlands Handballerinnen haben ihren ersten EM-Titel verpasst. Das Team von Bundestrainer Markus Gaugisch unterlag dem Olympia-Zweiten Frankreich im Endspiel in Kattowitz mit 18:28. Statt dem ersten EM-Gold überhaupt gab es mit Silber die zweite Medaille bei einer Europameisterschaft seit 1994. Bundespräsident Frank-Walter Steinmeier und Bundeskanzler Friedrich Merz haben den Sportlerinnen zu ihrer starken EM gratuliert. „Respekt für acht Siege in neun Spielen, eine Mannschaft, die nie aufgegeben, und ein Teamgeist, der begeistert hat“, schrieb Steinmeier bei Instagram. Merz übermittelte seine Glückwünsche am Sonntagabend per Videoschalte in die deutsche Teamkabine nach Kattowitz. Er schrieb bei Instagram: „Gut gekämpft, aber es hat leider nicht gereicht.“\n\nSoweit die Meldungen vom 21.12.2026.",
+     "questions": [
+      {
+       "q": "Warum protestierten rund 200.000 Hisbollah-Anhänger in Beirut?",
+       "options": [
+        "Gegen die geplante Entwaffnung der Miliz",
+        "Gegen israelische Angriffe auf Beirut",
+        "Für die Absetzung der libanesischen Regierung",
+        "Für die Freilassung eines festgenommenen Schützen"
+       ],
+       "answer": 0,
+       "explain": "The report states that approximately 200,000 Hezbollah supporters protested against the authorities' planned disarmament of the militia."
+      },
+      {
+       "q": "Wie ist die vermittelte Waffenruhe für die Ukraine geregelt?",
+       "options": [
+        "Ein sechswöchiger Waffenstillstand über den gesamten Januar",
+        "Eine kontinuierliche Feuerpause vom 24. Dezember bis 8. Januar",
+        "Drei separate Waffenruhen von jeweils 48 Stunden Dauer",
+        "Zwei Waffenruhen ausschließlich an den Weihnachtstagen"
+       ],
+       "answer": 2,
+       "explain": "The bulletin specifies three separate 48-hour truces between December 24 and January 8 covering western Christmas, New Year, and Orthodox Christmas."
+      },
+      {
+       "q": "Zu welcher Strafe wurde der Täter des Anschlags in Magdeburg verurteilt?",
+       "options": [
+        "Zu lebenslanger Haft",
+        "Zu 15 Jahren mit Sicherungsverwahrung",
+        "Zu einer mehrjährigen Jugendstrafe",
+        "Zu einer Einweisung in eine psychiatrische Klinik"
+       ],
+       "answer": 0,
+       "explain": "The Magdeburg regional court sentenced the perpetrator to life imprisonment ('lebenslange Haft')."
+      },
+      {
+       "q": "Welche Daten von Kunden wurden laut Eurostar bei dem Vorfall nicht kompromittiert?",
+       "options": [
+        "Namen und Anschriften",
+        "Buchungszeiten und Zielorte",
+        "Telefonnummern und E-Mail-Adressen",
+        "Zahlungsdaten, Passwörter und Passinformationen"
+       ],
+       "answer": 3,
+       "explain": "Eurostar stated that no payment details, passwords, or passport information of customers were compromised."
+      },
+      {
+       "q": "Was teilte die WHO zu den MERS-Infektionen in China mit?",
+       "options": [
+        "Drei Personen über 50 Jahre infizierten sich, eine starb.",
+        "Hunderte Verdachtsfälle wurden in Ürümqi registriert.",
+        "Alle drei Infizierten haben die Krankheit unbeschadet überstanden.",
+        "Das Virus verbreitet sich deutlich schneller als das SARS-CoV-Virus."
+       ],
+       "answer": 0,
+       "explain": "According to the WHO, three people over the age of 50 were infected in Ürümqi, and one of them died."
+      }
+     ],
+     "model": "gemini-flash-latest"
     },
     {
      "id": "dw-202612181023",
