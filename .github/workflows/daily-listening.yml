@@ -4,7 +4,13 @@
 name: Daily listening
 on:
   schedule:
-    - cron: "15 6 * * *"   # 06:15 UTC = 07:15 in Germany (winter), 06:15 in the UK
+    # GitHub often starts scheduled runs late (sometimes hours), so there are several a day.
+    # Each run adds any new episode and retries questions that are still missing; extra runs cost nothing.
+    - cron: "37 3 * * *"
+    - cron: "37 5 * * *"
+    - cron: "37 7 * * *"
+    - cron: "37 11 * * *"
+    - cron: "37 16 * * *"
   workflow_dispatch: {}     # lets you run it by hand from the Actions tab
   push:                     # also runs when this job itself is changed
     branches: [main]
@@ -15,7 +21,7 @@ concurrency: daily-listening
 jobs:
   listening:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v5
       - uses: actions/setup-node@v5

@@ -26,7 +26,7 @@ const SOURCES = [
 ];
 const KEY = process.env.GEMINI_API_KEY || "";
 const MODELS = (process.env.GEMINI_MODEL ? [process.env.GEMINI_MODEL] : [])
-  .concat(["gemini-flash-latest", "gemini-3.8-flash", "gemini-3.6-flash", "gemini-flash-lite-latest"]);
+  .concat(["gemini-flash-latest", "gemini-flash-lite-latest", "gemini-3.8-flash", "gemini-3.6-flash", "gemini-3.5-flash-lite"]);
 const MAX_AUDIO = 18 * 1024 * 1024; // inline audio limit (Gemini allows about 20 MB per request)
 
 const T0 = Date.now();
@@ -91,21 +91,24 @@ async function askGemini(src, item, audio) {
     ] }],
     generationConfig: { responseMimeType: "application/json", temperature: 0.4 }
   };
-  let lastErr = "";
-  for (const model of MODELS) {
-    if (Date.now() - T0 > 9 * 60 * 1000) { lastErr += " (out of time)"; break; }
+  const errors = [];
+  for (let attempt = 0; attempt < 2 * MODELS.length; attempt++) {
+    // Go through every model once; if they were all busy or over the free limit, wait and go round once more.
+    const model = MODELS[attempt % MODELS.length];
+    if (Date.now() - T0 > 11 * 60 * 1000) { errors.push("out of time"); break; }
+    if (attempt === MODELS.length) { log("all models failed, waiting 60s before trying again"); await new Promise((r) => setTimeout(r, 60000)); }
     try {
       log("asking " + model);
       const res = await get("https://generativelanguage.googleapis.com/v1beta/models/" + model + ":generateContent", {
         method: "POST", headers: { "Content-Type": "application/json", "x-goog-api-key": KEY }, body: JSON.stringify(body)
       }, 180);
       const j = await res.json();
-      if (!res.ok) { lastErr = model + ": " + res.status + " " + ((j.error && j.error.message) || ""); continue; }
+      if (!res.ok) { errors.push(model + ": " + res.status + " " + ((j.error && j.error.message) || "").slice(0, 200)); log(errors[errors.length - 1]); continue; }
       const text = (((j.candidates || [])[0] || {}).content || { parts: [] }).parts.map((p) => p.text || "").join("");
       const out = JSON.parse(text.replace(/^```(?:json)?\s*|\s*```$/g, ""));
       const qs = (out.questions || []).filter((q) => q && q.q && Array.isArray(q.options) && q.options.length >= 2 &&
         Number.isInteger(q.answer) && q.answer >= 0 && q.answer < q.options.length);
-      if (qs.length < 3) { lastErr = model + ": not enough valid questions"; continue; }
+      if (qs.length < 3) { errors.push(model + ": not enough valid questions"); continue; }
       return {
         headline: String(out.headline || "").trim(),
         summaryEn: String(out.summaryEn || "").trim(),
@@ -113,9 +116,9 @@ async function askGemini(src, item, audio) {
         questions: qs.slice(0, 5).map((q) => ({ q: String(q.q), options: q.options.map(String), answer: q.answer, explain: String(q.explain || "") })),
         model
       };
-    } catch (e) { lastErr = model + ": " + e.message; log(lastErr); }
+    } catch (e) { errors.push(model + ": " + e.message); log(errors[errors.length - 1]); }
   }
-  throw new Error(lastErr || "no model worked");
+  throw new Error(errors.join(" | ") || "no model worked");
 }
 
 async function main() {
@@ -133,29 +136,40 @@ async function main() {
       const item = parseFeed(await res.text())[0];
       if (!item) throw new Error("no episode with audio in feed");
       const id = src.id + "-" + item.pub.toISOString().slice(0, 16).replace(/[-:T]/g, "");
-      const have = list.find((e) => e.id === id || e.audio === item.audio);
-      if (have && (have.questions.length || !KEY)) { log(src.id + ": already have " + item.title); continue; }
-      const ep = have || {
-        id, date: berlinDate(item.pub), published: item.pub.toISOString(), title: item.title,
-        audio: item.audio, link: item.link, duration: item.duration, headline: "", summaryEn: "", transcript: "", questions: []
-      };
-      if (KEY) {
+      // One episode per day per source: the first one found that day stays, so the list isn't full of repeats.
+      if (list[0] && list[0].date === berlinDate(item.pub) && list[0].id !== id) log(src.id + ": already have today's episode");
+      else if (!list.find((e) => e.id === id || e.audio === item.audio)) {
+        list.unshift({
+          id, date: berlinDate(item.pub), published: item.pub.toISOString(), title: item.title, mime: item.mime,
+          description: item.description.slice(0, 1500), audio: item.audio, link: item.link, duration: item.duration,
+          headline: "", summaryEn: "", transcript: "", questions: []
+        });
+        log(src.id + ": new episode " + item.title);
+        changed = true;
+      } else log(src.id + ": already have " + item.title);
+    } catch (e) {
+      log(src.id + ": feed skipped. " + e.message);
+    }
+    // Make questions for the newest episodes that still have none (also catches up on a day that failed).
+    if (KEY) {
+      for (const ep of list.slice(0, 3).filter((e) => !e.questions.length)) {
         try {
-          log(src.id + ": downloading " + item.audio);
-          const ar = await get(item.audio, {}, 90);
+          log(src.id + ": downloading " + ep.audio);
+          const ar = await get(ep.audio, {}, 90);
           if (!ar.ok) throw new Error("audio " + ar.status);
           const buf = Buffer.from(await ar.arrayBuffer());
           if (buf.length > MAX_AUDIO) throw new Error("audio too large (" + Math.round(buf.length / 1048576) + " MB)");
-          Object.assign(ep, await askGemini(src, item, buf));
-          log(src.id + ": " + ep.questions.length + " questions from " + ep.model);
-        } catch (e) { log(src.id + ": questions failed, keeping audio only. " + e.message); }
+          Object.assign(ep, await askGemini(src, { title: ep.title, mime: ep.mime, description: ep.description || "" }, buf));
+          delete ep.qError;
+          log(src.id + ": " + ep.questions.length + " questions from " + ep.model + " for " + ep.title);
+        } catch (e) {
+          ep.qError = new Date().toISOString().slice(0, 16) + " " + e.message.slice(0, 600); // kept so the failure can be read later
+          log(src.id + ": questions failed for " + ep.title + ". " + e.message);
+        }
+        changed = true;
       }
-      if (!have) list.unshift(ep);
-      data.sources[src.id] = { name: src.name, speed: src.speed, episodes: list.slice(0, KEEP) };
-      changed = true;
-    } catch (e) {
-      log(src.id + ": skipped. " + e.message);
     }
+    if (list.length) data.sources[src.id] = { name: src.name, speed: src.speed, episodes: list.slice(0, KEEP) };
   }
   if (!changed) return log("Nothing new.");
   data.updated = new Date().toISOString();
