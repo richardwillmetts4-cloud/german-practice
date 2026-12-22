@@ -661,7 +661,7 @@
     }
     var qs = ep.questions || [];
     if (!qs.length) {
-      html += '<div class="card">Questions for this news are not ready yet. You can still listen' + (ep.link ? ', or <a href="' + esc(ep.link) + '" target="_blank" rel="noopener">read it on the website</a>' : "") + ".</div>";
+      html += '<div class="card">The questions for this news are still being made and should appear later today. You can listen now' + (ep.link ? ', or <a href="' + esc(ep.link) + '" target="_blank" rel="noopener">read it on the website</a>' : "") + ".</div>";
     } else {
       var answered = 0, right = 0;
       html += "<h2>Questions</h2>" + qs.map(function (q, qi) {
