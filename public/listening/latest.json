@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T06:48:17.746Z",
+ "updated": "2026-12-22T15:17:43.227Z",
  "sources": {
   "ts100": {
    "name": "Tagesschau in 100 Sekunden",
@@ -223,6 +223,78 @@
    "name": "DW Langsam gesprochene Nachrichten",
    "speed": "Slower",
    "episodes": [
+    {
+     "id": "dw-202612221126",
+     "date": "2026-12-22",
+     "published": "2026-12-22T11:26:00.000Z",
+     "title": "22.12.2026 – Langsam Gesprochene Nachrichten",
+     "mime": "audio/mpeg",
+     "description": "22.12.2026 – Langsam Gesprochene Nachrichten – Trainiere dein Hörverstehen mit den Nachrichten der DW von Dienstag – als Text und als verständlich gesprochene Audio-Datei.",
+     "audio": "https://radiodownloaddw-a.akamaihd.net/Events/podcasts/de/2288_DKpodcast_lgn_de/B267F6FE_2-podcast-2288-80274776.mp3",
+     "link": "https://learngerman.dw.com/de/22-12-2026-langsam-gesprochene-nachrichten/a-80274776?maca=de-DKpodcast_lgn_de-2288-xml-mrss",
+     "duration": "09:33",
+     "headline": "DW Nachrichten vom 22. Dezember 2026",
+     "summaryEn": "The bulletin covers US chip export restrictions against China, Israeli-Moroccan diplomatic ties, the US president meeting Israel's new minister president, the UN Security Council nominating an interim general secretary, and EU climate and industrial policy negotiations.",
+     "transcript": "Dienstag, 22. Dezember 2026, 9 Uhr in Deutschland.\n\nUS-Kongress verschärft Exportbeschränkungen für KI-Chips nach China. Der US-Kongress hat ein Gesetzespaket beschlossen, das den Zugang Chinas zu leistungsstarken KI-Chips weiter einschränken soll. Nach dem Senat stimmte auch das Repräsentantenhaus parteiübergreifend ohne Gegenstimmen dafür. Die Unterschrift von Präsident Donald Trump steht noch aus. Vorgesehen sind unter anderem strengere Exportkontrollen und Maßnahmen zur Nachverfolgung von Chips.\n\nDie Beschränkungen könnten auch europäische Zulieferer wie den niederländischen Chipausrüster ASML treffen.\n\nDie EU-Kommission kritisierte die geplante Ausweitung der US-Exportkontrollen auf Unternehmen in Drittstaaten.\n\nAuch die Regierung in Peking verurteilte die Gesetze und kündigte entschlossene Maßnahmen an.\n\nIsrael und Marokko vertiefen diplomatische Beziehungen. Israel entsendet erstmals einen Botschafter nach Marokko.\n\nWie der israelische Außenminister Yair Lapid mitteilte, soll der 71-jährige Meir Cohen den Posten mit kommenden Jahres übernehmen.\n\nCohen war als Kind von Marokko nach Israel ausgewandert.\n\nErst vergangene Woche hatte Marokko die Entsendung seiner ersten Botschafterin nach Israel angekündigt.\n\nBeide Länder hatten 2020 unter Vermittlung der USA im Rahmen der sogenannten Abraham-Abkommen ihre Beziehungen normalisiert.\n\n2023 erkannte Israel die Souveränität Marokkos über die umstrittene Westsahara an.\n\nMarokko hatte mit der Ernennung einer Botschafterin bis zur Ablösung der rechtsreligiösen Regierung von Benjamin Netanjahu gewartet.\n\nEisencott reist zu US-Präsident Trump.\n\nUS-Präsident Donald Trump empfängt am heutigen Dienstag Israels neuen Ministerpräsidenten Gadi Eisencott zu einem ersten persönlichen Treffen auf seinem Anwesen Mar-a-Lago im US-Bundesstaat Florida.\n\nIm Mittelpunkt der Gespräche dürften die Konflikte im Nahen Osten stehen.\n\nBeide Regierungschefs wollen verhindern, dass der Iran in den Besitz von Atomwaffen gelangt.\n\nAnders als sein Amtsvorgänger Benjamin Netanjahu, sieht Eisencott derzeit keinen Anlass für weitere Militärschläge.\n\nEin weiteres Thema dürfte die Umsetzung von Trumps Friedensplan für den Gazastreifen sein.\n\nEisencott knüpft den Wiederaufbau an die Entwaffnung der islamistischen Hamas.\n\nAuch die Siedlergewalt im Westjordanland sowie die Lage im Libanon und in Syrien dürften zur Sprache kommen.\n\nUN-Sicherheitsrat nominiert Diplomatin als Interimsgeneralsekretärin.\n\nDer UN-Sicherheitsrat hat sich auf eine Übergangslösung für die Nachfolge von Generalsekretär António Guterres geeinigt.\n\nDas Gremium nominierte die aus Guyana stammende UN-Diplomatin Catherine Pollard als Interimsgeneralsekretärin für den Zeitraum vom 1. Januar bis zum 28. Februar 2027.\n\nDie Zustimmung der UN-Generalversammlung steht noch aus.\n\nDie Suche nach einem dauerhaften Nachfolger für Guterres ist wegen Unstimmigkeiten zwischen den Veto-Mächten im Sicherheitsrat festgefahren.\n\nGuterres scheidet zum Jahresende nach zwei fünfjährigen Amtszeiten aus.\n\nDie Bundesregierung hatte zuvor auf eine Einigung gedrängt und betont, dass eine Übergangslösung nicht zum Dauerzustand werden dürfe.\n\nHaftbefehl gegen früheren Regierungschef des Libanon.\n\nMehr als sechs Jahre nach der verheerenden Explosion im Hafen von Beirut geht die libanesische Justiz gegen die damalige Staats- und Militärführung vor.\n\nNach Angaben aus Justizkreisen leitete Ermittlungsrichter Tarek Bitar ein Verfahren gegen Ex-Präsident Michel Aoun ein und erließ Haftbefehle gegen Ex-Regierungschef Hassan Diab sowie weitere frühere Amtsträger.\n\nNeun ranghohe ehemalige Vertreter des Militärs und der Sicherheitsbehörden wurden festgenommen.\n\nMinisterpräsident Nawaf Salam begrüsste das Vorgehen.\n\nBei der Explosion im August 2020 kamen mehr als 220 Menschen ums Leben, über 6.500 wurden verletzt.\n\nBislang wurde niemand wegen seiner Verantwortung für die Katastrophe verurteilt.\n\nEU-Staaten kommen bei Industrie- und Klimapolitik nicht voran.\n\nDie Verhandlungen der EU-Staatennach neue Herkunftsregeln für Industrieprodukte und CO2-Vorgaben für Autos sind gescheitert.\n\nDie irische EU-Ratspräsidentschaft gab ihre Vermittlungsbemühungen nach sechs Monaten auf.\n\nDie geplanten Gesetze sollen die europäische Industriestärke und den Klimaschutz voranbringen.\n\nUmstritten ist unter anderem, inwieweit Bauteile aus Japan und Südkorea bei Autos mit dem Herkunftsmerkmal Made in Europe zulässig sein sollen.\n\nUneinigkeit herrscht auch darüber, in welchem Umfang Fahrzeuge mit alternativen Kraftstoffen als emissionsfrei angerechnet werden dürfen.\n\nLitauen übernimmt im Januar den EU-Ratsvorsitz und damit auch die Vermittlung in den Verhandlungen.\n\nSoweit die Nachrichten vom 22.12.2026.",
+     "questions": [
+      {
+       "q": "Wie stimmte das US-Repräsentantenhaus über das Gesetzespaket zu KI-Chips ab?",
+       "options": [
+        "Mit knappe Mehrheit",
+        "Parteiübergreifend ohne Gegenstimmen",
+        "Gegen den Willen des Senats",
+        "Einstimmig mit Enthaltungen"
+       ],
+       "answer": 1,
+       "explain": "The report states that the House of Representatives voted across party lines without opposing votes."
+      },
+      {
+       "q": "Wer soll der neue botschafter Israels in Marokko werden?",
+       "options": [
+        "Yair Lapid",
+        "Benjamin Netanjahu",
+        "Meir Cohen",
+        "Gadi Eisencott"
+       ],
+       "answer": 2,
+       "explain": "The text names Meir Cohen as the designated ambassador to Morocco."
+      },
+      {
+       "q": "Wo treffen sich US-Präsident Trump und der israelische Ministerpräsident Gadi Eisencott?",
+       "options": [
+        "Im Weißen Haus in Washington",
+        "In Jerusalem",
+        "In Mar-a-Lago in Florida",
+        "In New York bei der UN"
+       ],
+       "answer": 2,
+       "explain": "The meeting takes place at Trump's estate Mar-a-Lago in Florida."
+      },
+      {
+       "q": "Wer wurde vom UN-Sicherheitsrat als Interimsgeneralsekretärin nominiert?",
+       "options": [
+        "Catherine Pollard",
+        "António Guterres",
+        "Ursula von der Leyen",
+        "Angela Merkel"
+       ],
+       "answer": 0,
+       "explain": "The UN Security Council nominated the diplomat Catherine Pollard."
+      },
+      {
+       "q": "Welches Land übernimmt im Januar den EU-Ratsvorsitz?",
+       "options": [
+        "Irland",
+        "Litauen",
+        "Deutschland",
+        "Frankreich"
+       ],
+       "answer": 1,
+       "explain": "The bulletin states that Lithuania takes over the EU Council presidency in January."
+      }
+     ],
+     "model": "gemini-flash-lite-latest"
+    },
     {
      "id": "dw-202612211052",
      "date": "2026-12-21",
