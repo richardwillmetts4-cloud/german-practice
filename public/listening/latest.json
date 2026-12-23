@@ -1,10 +1,82 @@
 {
- "updated": "2026-12-22T15:17:43.227Z",
+ "updated": "2026-12-23T10:53:24.504Z",
  "sources": {
   "ts100": {
    "name": "Tagesschau in 100 Sekunden",
    "speed": "Normal speed",
    "episodes": [
+    {
+     "id": "ts100-202612230959",
+     "date": "2026-12-23",
+     "published": "2026-12-23T09:59:00.000Z",
+     "title": "tagesschau in 100 Sekunden",
+     "mime": "audio/mpeg",
+     "description": "tagesschau in 100 Sekunden",
+     "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1223/AU-20261223-1059-1200.mp3",
+     "link": "https://www.tagesschau.de/tagesschau_in_100_sekunden/audio-3674044.html",
+     "duration": "00:02:58",
+     "headline": "Tagesschau: Tod von Clint Eastwood und aktuelle Weltnachrichten",
+     "summaryEn": "This news bulletin reports on the passing of actor Clint Eastwood, Trump's meeting with Israel's prime minister, fresh missile strikes in Ukraine, rising donation numbers in Germany, and upcoming changes to border controls.",
+     "transcript": "Guten Morgen, ich begrüße Sie zur Tagesschau.\n\nTrauer um Clint Eastwood. Der US-Schauspieler und Regisseur starb im Alter von 96 Jahren. Das teilte eine Sprecherin der Familie mit. Eastwood wurde in den 1960er Jahren mit Rollen in Italo-Western und später in der Filmreihe \"Dirty Harry\" zum Star. Auch als Regisseur feierte er große Erfolge und gewann mehrere Oscars.\n\nIsraels neuer Premierminister Eisenkot bei Trump. Der US-Präsident empfing Eisenkot auf seinem Anwesen in Mar-a-Lago in Florida. Im Mittelpunkt der Gespräche stand der Konflikt mit Iran. Trump sagte, es gebe keinen konkreten Plan für ein erneutes militärisches Vorgehen gegen das Land.\n\nErneut massive russische Luftangriffe auf die Ukraine. Kurz vor der vereinbarten Waffenruhe gab es in der Hauptstadt Kiew zahlreiche Raketeneinschläge. Mindestens zwei Menschen wurden laut Behörden getötet. In einigen Stadtteilen fielen Strom und Wasser aus. Bei Angriffen in der Stadt Saporischschja gab es nach Angaben des Zivilschutzes mindestens sieben Tote.\n\nSpendenbereitschaft in Deutschland weiter hoch. Die Diakonie Katastrophenhilfe verzeichnet 2026 mehr Spenden als im Vorjahr. Den Menschen sei das Schicksal von Millionen Notleidenden nicht egal, sagte Präsidentin Prün. Auch Caritas international und Welthungerhilfe betonten, man erlebe nach wie vor eine große Solidarität. Das sei gerade in wirtschaftlich schwierigen Zeiten bemerkenswert.\n\nWeniger stationäre Grenzkontrollen ab Januar. Vor der deutschen Grenze soll es stattdessen mehr mobile Fahndungen geben, wie ein Sprecher des Bundesinnenministeriums sagte. Begründet wird das unter anderem mit gesunkenen Asylbewerberzahlen. Die etwa 12.000 Bundespolizisten sollen im Einsatz bleiben, auch Zurückweisungen soll es weiter geben. Die Regelung für die Kontrollen gilt noch bis März.\n\nTeslas dürfen in Deutschland Fahrassistenzsysteme nutzen. Das teilte das Bundesverkehrsministerium auf X mit. Das Unternehmen müsse nun noch das notwendige Software-Update bereitstellen. Bei dem System handelt es sich um eine Vorstufe für selbstfahrende Autos, bei der der Mensch am Steuer weiter die Verantwortung trägt und jederzeit eingreifen können muss.\n\nSpaceX holt erstmals Starship-Rakete vollständig zurück. Kurz nach dem Start wurde die untere Raketenstufe von Greifarmen wieder aufgefangen. Die obere Raketenstufe flog ins All, umrundete etwa 24 Stunden die Erde und wurde dann ebenfalls aufgefangen. Beide Teile könnten erneut verwendet werden, hieß es vom US-Unternehmen.\n\nDas Wetter: Heute viele Wolken, nur hier und da mal Sonne und gebietsweise Regen, in den südlichen und östlichen Höhenlagen etwas Schnee möglich. Von Nordwesten auflebender Wind. Höchstwerte 2 bis 9 Grad.",
+     "questions": [
+      {
+       "q": "Wodurch wurde Clint Eastwood in den 1960er Jahren bekannt?",
+       "options": [
+        "Durch seine Siege bei den Oscar-Verleihungen",
+        "Durch Rollen in Italo-Western",
+        "Durch die Regie von Dokumentarfilmen",
+        "Durch seine Moderation im US-Fernsehen"
+       ],
+       "answer": 1,
+       "explain": "The report states that Eastwood became a star in the 1960s through roles in Spaghetti Westerns (Italo-Western)."
+      },
+      {
+       "q": "Was sagte Donald Trump über ein militärisches Vorgehen gegen den Iran?",
+       "options": [
+        "Ein Militäreinsatz sei bereits fest eingeplant.",
+        "Er wolle vor einer Entscheidung den UN-Sicherheitsrat befragen.",
+        "Es gebe aktuell keinen konkreten Plan für ein solches Vorgehen.",
+        "Die USA würden sich an keinen weiteren Militäraktionen beteiligen."
+       ],
+       "answer": 2,
+       "explain": "Trump explicitly stated that there was no concrete plan for renewed military action against Iran."
+      },
+      {
+       "q": "Wie viele Todesopfer gab es laut Zivilschutz bei den Angriffen in Saporischschja?",
+       "options": [
+        "Mindestens zwei Tote",
+        "Mindestens fünf Tote",
+        "Mindestens sieben Tote",
+        "Mindestens zehn Tote"
+       ],
+       "answer": 2,
+       "explain": "Civil defense reported at least seven fatalities following attacks in the city of Zaporizhzhia."
+      },
+      {
+       "q": "Welche Entwicklung meldete die Diakonie Katastrophenhilfe für das Jahr 2026?",
+       "options": [
+        "Mehr Spenden als im Vorjahr",
+        "Einen deutlichen Rückgang der Spenden",
+        "Gleichbleibende Einnahmen im Vergleich zu 2025",
+        "Eine Halbierung der Hilfsgelder"
+       ],
+       "answer": 0,
+       "explain": "The report highlights that the organization recorded more donations in 2026 than in the previous year."
+      },
+      {
+       "q": "Was soll ab Januar an den deutschen Grenzen anstelle stationärer Kontrollen verstärkt werden?",
+       "options": [
+        "Elektronische Grenzzäune",
+        "Mobile Fahndungen",
+        "Überwachungsflüge durch Drohnen",
+        "Vollständige Grenzschließungen"
+       ],
+       "answer": 1,
+       "explain": "The spokesperson mentioned that there will be more mobile searches instead of stationary border controls."
+      }
+     ],
+     "model": "gemini-3.6-flash"
+    },
     {
      "id": "ts100-202612220345",
      "date": "2026-12-22",
@@ -223,6 +295,78 @@
    "name": "DW Langsam gesprochene Nachrichten",
    "speed": "Slower",
    "episodes": [
+    {
+     "id": "dw-202612231012",
+     "date": "2026-12-23",
+     "published": "2026-12-23T10:12:00.000Z",
+     "title": "23.12.2026 – Langsam Gesprochene Nachrichten",
+     "mime": "audio/mpeg",
+     "description": "23.12.2026 – Langsam Gesprochene Nachrichten – Trainiere dein Hörverstehen mit den Nachrichten der DW von Mittwoch – als Text und als verständlich gesprochene Audio-Datei.",
+     "audio": "https://radiodownloaddw-a.akamaihd.net/Events/podcasts/de/2288_DKpodcast_lgn_de/A75108C8_2-podcast-2288-80283735.mp3",
+     "link": "https://learngerman.dw.com/de/23-12-2026-langsam-gesprochene-nachrichten/a-80283735?maca=de-DKpodcast_lgn_de-2288-xml-mrss",
+     "duration": "05:21",
+     "headline": "Nachrichten vom 23. Dezember 2026",
+     "summaryEn": "Trump and Israel discuss Iran, Ukraine continues defense talks, Afghanistan sees new Pakistan strikes, Argentina convicts Maradona's medical team, and Peru struggles with mudslides.",
+     "transcript": "Mittwoch, 23. Dezember 2026, 9 Uhr in Deutschland.\n\nTrump und Eisenkott demonstrieren Einigkeit im Irankonflikt. Die USA und Israel haben nach Angaben von US-Präsident Donald Trump keine konkreten Pläne für erneute Militärschläge gegen den Iran. Das sagte Trump nach seinem ersten persönlichen Treffen mit Israels neuem Ministerpräsidenten Gadi Eisenkott in Florida. Beide seien sich einig, dass der Iran niemals eine Atomwaffe besitzen dürfe. „Teheran solle sich besser benehmen“, warnte Trump. Mit Blick auf den Gazastreifen erklärte Trump, er würde ein erneutes militärisches Vorgehen Israels unterstützen, sollte die radikalislamische Hamas ihre Waffen in dem Palästinensergebiet am Mittelmeer nicht abgeben. Die Hamas wird von zahlreichen Staaten als Terrororganisation eingestuft.\n\nSelenskyj dankt Trump für Unterstützung im Ukrainekrieg. Vor dem Inkrafttreten mehrerer Waffenruhen im Ukrainekrieg hat Präsident Wolodymyr Selenskyj mit US-Präsident Donald Trump telefoniert. Nach dem Gespräch ließ Selenskyj verlauten, die Vorbereitungen auf die Feuerpausen über das westliche Weihnachtsfest, Neujahr und das orthodoxe Weihnachten Anfang Januar liefen. Außerdem dankte er Trump und den Amerikanern ausdrücklich für ihre Unterstützung im Abwehrkampf gegen Russland. Selenskyj teilte im Anschluss an das Telefonat auch mit, dass die Ukraine in Kürze die Lieferung neuer Flugabwehrraketen erwarte.\n\nKonflikt zwischen Pakistan und Afghanistan flammt erneut auf. Pakistan hat erneut Luftangriffe auf Ziele im Nachbarland Afghanistan geflogen. Nach vorläufigen Angaben der in Afghanistan herrschenden Taliban wurden dort zwölf Menschen getötet und weitere verletzt. Aus pakistanischen Sicherheitskreisen hieß es, die Angriffe hätten Lagern einer islamistischen Terrorgruppe in der afghanischen Provinz Paktika gegolten. Die Angaben beider Seiten lassen sich nicht unabhängig überprüfen. Seit der Machtübernahme der Taliban 2021 haben sich die Beziehungen zwischen den beiden asiatischen Ländern erheblich verschlechtert. Pakistan wirft Afghanistan vor, Terrorgruppen zu unterstützen. Seit Oktober 2025 fliegt das pakistanische Militär immer wieder Luftangriffe auf afghanisches Gebiet.\n\nHohe Haftstrafen für Angeklagte im Maradona-Prozess. Im Prozess um die Verantwortung für den Tod des argentinischen Fußballstars Diego Maradona sind die drei Hauptangeklagten zu langjährigen Haftstrafen verurteilt worden. Das Gericht in der Nähe von Buenos Aires verurteilte sie zu 10, 9 und 8 Jahren Gefängnis, sowie einem mehrjährigen Berufsverbot. Insgesamt waren sechs Mitglieder von Maradonas medizinischem Behandlungsteam angeklagt durch ihr Verhalten zum Tod des Fußballers beigetragen zu haben. Auch die anderen drei wurden verurteilt. Maradona war im November 2020 nach einer Gehirnoperation an Herzversagen gestorben. Er wurde 60 Jahre alt. Die Urteile sind noch nicht rechtskräftig.\n\nViele Tote durch Erdrutsch in Peru. Bei einer Schlammlawine sind in Peru mindestens 31 Menschen ums Leben gekommen. Mehr als 100 weitere seien verletzt worden, teilten die Behörden mit. Zwei Busse und mehrere Autos wurden den Angaben zufolge auf einer Straße in der südöstlichen Gemeinde San Gaban von dem Erdrutsch erfasst. In die schwer zugängliche Region am Osthang der Anden seien Hubschrauber entsandt worden. Laut Perus Nationalpolizei blockieren Schlamm und Gesteinsmassen die Straße. In mehreren Ländern Südamerikas spitzt sich die Wetterlage derzeit wegen des Klimaphänomens El Nino zu. Massive Regenfälle haben in der Region zahlreiche Flüsse über die Ufer treten lassen.\n\nHollywood trauert um Oscarpreisträger Clint Eastwood. Die US-Filmlegende Clint Eastwood ist im Alter von 96 Jahren gestorben. Wie eine Sprecherin seiner Familie mitteilte, starb der Schauspieler und Regisseur eines natürlichen Todes auf seiner Ranch in Carmel in Kalifornien. Eastwood wurde in den 1960er Jahren mit Western wie Für eine Handvoll Dollar weltberühmt. In den 1970er Jahren feierte er mit seiner Rolle als harter Polizist in der Krimi-Reihe Dirty Harry weitere Erfolge. Für Gnadenlos und Million Dollar Baby gewann er jeweils zwei Oscars. Noch im Alter von 94 Jahren drehte er das Gerichtsdrama Juror Number Two. Zahlreiche Filmkollegen würdigten Eastwood, darunter Arnold Schwarzenegger und Morgan Freeman.",
+     "questions": [
+      {
+       "q": "Wer ist Gadi Eisenkott?",
+       "options": [
+        "Israels neuer Ministerpräsident",
+        "Der US-Präsident",
+        "Ein Minister aus dem Iran",
+        "Ein Sprecher der Hamas"
+       ],
+       "answer": 0,
+       "explain": "Gadi Eisenkott ist Israels neuer Ministerpräsident."
+      },
+      {
+       "q": "Was liefert die USA der Ukraine laut Selenskyj bald?",
+       "options": [
+        "Kampfjets",
+        "Flugabwehrraketen",
+        "Kriegsschiffe",
+        "Panzer"
+       ],
+       "answer": 1,
+       "explain": "Die Ukraine erwartet bald die Lieferung neuer Flugabwehrraketen."
+      },
+      {
+       "q": "Wie viele Menschen wurden bei den Luftangriffen in Afghanistan laut Taliban getötet?",
+       "options": [
+        "Zehn",
+        "Zwölf",
+        "Fünfzehn",
+        "Zwanzig"
+       ],
+       "answer": 1,
+       "explain": "Laut den Taliban wurden zwölf Menschen getötet."
+      },
+      {
+       "q": "Wie viele Jahre Gefängnis bekam der am stärksten verurteilte Hauptangeklagte im Maradona-Prozess?",
+       "options": [
+        "Acht Jahre",
+        "Neun Jahre",
+        "Zehn Jahre",
+        "Zwölf Jahre"
+       ],
+       "answer": 2,
+       "explain": "Der Hauptangeklagte wurde zu zehn Jahren Gefängnis verurteilt."
+      },
+      {
+       "q": "Wie alt wurde die Filmlegende Clint Eastwood?",
+       "options": [
+        "90 Jahre",
+        "94 Jahre",
+        "96 Jahre",
+        "98 Jahre"
+       ],
+       "answer": 2,
+       "explain": "Clint Eastwood starb im Alter von 96 Jahren."
+      }
+     ],
+     "model": "gemini-flash-lite-latest"
+    },
     {
      "id": "dw-202612221126",
      "date": "2026-12-22",
