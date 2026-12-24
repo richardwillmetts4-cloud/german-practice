@@ -1,10 +1,82 @@
 {
- "updated": "2026-12-23T10:53:24.504Z",
+ "updated": "2026-12-24T10:53:58.965Z",
  "sources": {
   "ts100": {
    "name": "Tagesschau in 100 Sekunden",
    "speed": "Normal speed",
    "episodes": [
+    {
+     "id": "ts100-202612240904",
+     "date": "2026-12-24",
+     "published": "2026-12-24T09:04:00.000Z",
+     "title": "tagesschau in 100 Sekunden",
+     "mime": "audio/mpeg",
+     "description": "tagesschau in 100 Sekunden",
+     "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1224/AU-20261224-1004-1600.mp3",
+     "link": "https://www.tagesschau.de/tagesschau_in_100_sekunden/audio-3675972.html",
+     "duration": "00:02:28",
+     "headline": "Ukraine, Steinmeier, Weihnachten, Bahn, Peru",
+     "summaryEn": "Russia-Ukraine truce announced, Steinmeier speaks on values, Christmas celebrations begin, rail crime rises, and rain causes floods and landslides in Peru.",
+     "transcript": "Waffenruhe zwischen Ukraine und Russland in Kraft getreten. Sie begann um 22 Uhr mitteleuropäischer Zeit und soll 48 Stunden dauern.\nEs ist die erste von drei kurzen Feuerpausen, die zu den Feiertagen vereinbart wurden. Bei russischen Angriffen auf die Ukraine waren zuvor erneut mehrere Menschen getötet worden.\nMoskau meldete den Abschuss zahlreicher ukrainischer Drohnen.\n\nWeihnachtsansprache des Bundespräsidenten. Steinmeier würdigt den Wert des gesellschaftlichen Engagements für die Demokratie.\nAußerdem betont er die Bedeutung von Dankbarkeit.\nWörtlich sagt Steinmeier: Wer Dankbarkeit verspürt, der fühlt auch eine Verpflichtung zum eigenen Tun.\nDas könne auch das gesellschaftliche Klima verändern.\nEs ist Steinmeiers letzte Ansprache als Staatsoberhaupt, seine Amtszeit endet im März.\n\nChristen in aller Welt feiern die Geburt Jesu.\nMit dem Heiligabend beginnen die Weihnachtsfeierlichkeiten.\nFür viele Menschen ist es Tradition, einen Gottesdienst zu besuchen.\nLeitende Geistliche in Deutschland riefen bereits zu Zuversicht und Hoffnung auf.\nAm Abend feiert Papst Leo die traditionelle Christmette im Petersdom.\n\nGewalt gegen Bahnbedienstete nimmt weiter zu.\nVon Januar bis Oktober hat die Bahnpolizei mehr als 3.100 Fälle registriert,\n450 mehr als im Vorjahreszeitraum.\nGemeldet wurden unter anderem 1.200 Körperverletzungen.\nIm Februar hatte es sogar einen tödlichen Angriff auf einen Zugbegleiter in Rheinland-Pfalz gegeben.\n\nErdrutsch nach schweren Regenfällen in Peru.\nIm Südosten des Landes ist die Zahl der Todesopfer auf 61 gestiegen.\nWeitere 60 Menschen werden noch vermisst, teilte der Zivilschutz mit.\nEine Schlammlawine hatte auf einer Fernstraße zahlreiche Fahrzeuge erfasst.\nIm Westen Boliviens sind 26 eingeschlossene Bergleute aus einer Goldmine gerettet worden.\nDie Regenfälle in der Region hatten die Zugänge zur Mine überflutet.\n\nDas Wetter: Oft wolkenverhangen und gebietsweise Regen.\nVon der Mitte bis in den Südosten teils kräftige Regenfälle.\nIm Nordosten neben ein paar Schauern auch Wolkenlücken, dabei windig.\n4 bis 12 Grad.",
+     "questions": [
+      {
+       "q": "Wie lange soll die ausgerufene Waffenruhe zwischen der Ukraine und Russland dauern?",
+       "options": [
+        "24 Stunden",
+        "48 Stunden",
+        "72 Stunden",
+        "96 Stunden"
+       ],
+       "answer": 1,
+       "explain": "The report states that the truce is scheduled to last for 48 hours."
+      },
+      {
+       "q": "Wann endet die Amtszeit von Bundespräsident Steinmeier laut der Ansprache?",
+       "options": [
+        "Im Januar",
+        "Im Februar",
+        "Im März",
+        "Im April"
+       ],
+       "answer": 2,
+       "explain": "The broadcast mentions that his term in office ends in March."
+      },
+      {
+       "q": "Wie viele Fälle von Gewalt gegen Bahnbedienstete hat die Bahnpolizei bis Oktober registriert?",
+       "options": [
+        "Mehr als 3.100",
+        "Genau 2.100",
+        "Etwa 4.100",
+        "Rund 1.300"
+       ],
+       "answer": 0,
+       "explain": "The federal police registered more than 3,100 cases of violence against railway staff."
+      },
+      {
+       "q": "Auf wie viele Todesopfer ist die Zahl nach den Erdrutschen in Peru gestiegen?",
+       "options": [
+        "41",
+        "51",
+        "61",
+        "71"
+       ],
+       "answer": 2,
+       "explain": "The death toll from the landslides in Peru has risen to 61."
+      },
+      {
+       "q": "Wie hoch sind die Temperaturen laut Wetterbericht im Norden?",
+       "options": [
+        "0 bis 8 Grad",
+        "2 bis 10 Grad",
+        "4 bis 12 Grad",
+        "6 bis 14 Grad"
+       ],
+       "answer": 2,
+       "explain": "The weather forecast states temperatures between 4 and 12 degrees."
+      }
+     ],
+     "model": "gemini-flash-lite-latest"
+    },
     {
      "id": "ts100-202612230959",
      "date": "2026-12-23",
