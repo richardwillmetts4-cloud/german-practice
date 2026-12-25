@@ -1,10 +1,82 @@
 {
- "updated": "2026-12-24T10:53:58.965Z",
+ "updated": "2026-12-25T11:03:37.907Z",
  "sources": {
   "ts100": {
    "name": "Tagesschau in 100 Sekunden",
    "speed": "Normal speed",
    "episodes": [
+    {
+     "id": "ts100-202612250851",
+     "date": "2026-12-25",
+     "published": "2026-12-25T08:51:00.000Z",
+     "title": "tagesschau in 100 Sekunden",
+     "mime": "audio/mpeg",
+     "description": "tagesschau in 100 Sekunden",
+     "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1225/AU-20261225-0951-4600.mp3",
+     "link": "https://www.tagesschau.de/tagesschau_in_100_sekunden/audio-3677076.html",
+     "duration": "00:03:01",
+     "headline": "Papst, Ukraine, Kongo, ISS und Surfen in Florida",
+     "summaryEn": "The Pope gave his Christmas message, the Ukraine war and fighting in Congo continued, the ISS received a repair mission, and Florida saw its annual surfing Santa event.",
+     "transcript": "Papst ruft an Weihnachten zufrieden und mit Menschlichkeit auf. In der Christmette im Petersdom sprach Leo der XIV. von Hoffnung und Aussicht auf Frieden auch in schwierigen Zeiten. Jeder könne durch Liebe und Demut dazu beitragen. Heute Mittag verkündet der Papst seine Weihnachtsbotsschaft und spendet den traditionellen Segen Urbi et Orbi.\n\nWeihnachtsansprache des Bundespräsidenten. Steinmeier würdigt den Wert des gesellschaftlichen Engagements für die Demokratie. Außerdem betont er die Bedeutung von Dankbarkeit. Wörtlich sagt er, wer Dankbarkeit verspürt, der fühlt auch eine Verpflichtung zum eigenen Tun. Das könne auch das gesellschaftliche Klima verändern. Es ist Steinmeiers letzter Ansprache als Staatsoberhaupt, seine Amtszeit endet im März.\n\nZweitägige Waffenruhe im Ukrainekrieg weitgehend eingehalten. Dennoch hat es in mehreren Regionen in der Nacht vereinzelt Luftalarm und Drohnenangriffe gegeben. Sowohl der ukrainische Präsident Selenski, als auch der russische Staatschef Putin sprachen von kleineren Verstößen. Die erste von drei begrenzten Feuerpausen läuft heute Abend aus. Die nächsten Pausen sollen zum Jahreswechsel und für das orthodoxe Weihnachtsfest gelten.\n\nMindestens 115 Tote bei schweren Überschwemmungen in der Demokratischen Republik Kongo. In der Hauptstadt Kinshasa waren nach tagelangen Regenfällen drei Flüsse über die Ufer getreten. Die Fluten beschädigten tausende Gebäude, darunter auch mehrere Gesundheitseinrichtungen. Das Gesundheitsministerium warnt nun vor einem drohenden Koleraausbruch.\n\nWeihnachten an Bord der internationalen Raumstation. Außerplanmäßig mussten zwei Astronauten wegen eines defekten Kühlsystems einen sechsstündigen Außeneinsatz absolvieren. In den kommenden Tagen wird die Reparatur wahrscheinlich noch einen weiteren Einsatz erfordern. Der Stimmung an Bord der ISS tat dies keinen Abbruch. Während einer kleinen Feier sandte die Crew Weihnachtsgrüße an die ganze Menschheit.\n\nWeihnachtstradition im US-Bundesstaat Florida. Tausende kamen am Heiligabend zum Coco Beach zu den beliebten Surfing Centers. Hunderte als Weihnachtsmann verkleidete Surfer stürzten sich dabei in die Wellen. Das Surf Fest gehört mittlerweile zu einer der bekanntesten Weihnachtsveranstaltungen der Region und zieht jedes Jahr zahlreiche Zuschauer an.\n\nDas Wetter: überwiegend bedeckt, etwas Sonne an Oder und Neisse. Gebietsweise Regen, vor allem in der Ostdem Hälfe, an den Alpen Dauerregen 5 bis 14 Grad.",
+     "questions": [
+      {
+       "q": "Wann endet die Amtszeit des Bundespräsidenten Steinmeier laut der Nachricht?",
+       "options": [
+        "Ende Februar",
+        "Ende März",
+        "Ende April",
+        "Ende Mai"
+       ],
+       "answer": 1,
+       "explain": "The bulletin explicitly states that his term ends in March."
+      },
+      {
+       "q": "Was passierte in der Hauptstadt Kinshasa im Kongo?",
+       "options": [
+        "Schwere Überschwemmungen",
+        "Ein schweres Erdbeben",
+        "Ein politischer Streik",
+        "Ein großer Stromausfall"
+       ],
+       "answer": 0,
+       "explain": "The text mentions severe floods caused by heavy rain overflowing three rivers."
+      },
+      {
+       "q": "Warum mussten zwei Astronauten auf der ISS einen Außeneinsatz absolvieren?",
+       "options": [
+        "Wegen eines defekten Solarpaneels",
+        "Wegen eines defekten Kühlsystems",
+        "Wegen einer beschädigten Antenne",
+        "Wegen eines Lecks im Wohnmodul"
+       ],
+       "answer": 1,
+       "explain": "The report specifies an unplanned spacewalk due to a defective cooling system."
+      },
+      {
+       "q": "Wo fand die Veranstaltung mit den surfenden Weihnachtsmännern statt?",
+       "options": [
+        "In Miami Beach",
+        "In Venice Beach",
+        "In Coco Beach",
+        "In Palm Beach"
+       ],
+       "answer": 2,
+       "explain": "The audio mentions thousands coming to Coco Beach in Florida for the event."
+      },
+      {
+       "q": "Wie hoch waren die Höchsttemperaturen beim Wetterbericht in der Nachricht?",
+       "options": [
+        "Bis zu 10 Grad",
+        "Bis zu 12 Grad",
+        "Bis zu 14 Grad",
+        "Bis zu 16 Grad"
+       ],
+       "answer": 2,
+       "explain": "The weather forecast states temperatures ranging from 5 up to 14 degrees."
+      }
+     ],
+     "model": "gemini-flash-lite-latest"
+    },
     {
      "id": "ts100-202612240904",
      "date": "2026-12-24",
