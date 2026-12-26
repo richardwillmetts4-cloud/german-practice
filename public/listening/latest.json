@@ -1,10 +1,82 @@
 {
- "updated": "2026-12-25T11:03:37.907Z",
+ "updated": "2026-12-26T10:40:08.767Z",
  "sources": {
   "ts100": {
    "name": "Tagesschau in 100 Sekunden",
    "speed": "Normal speed",
    "episodes": [
+    {
+     "id": "ts100-202612260844",
+     "date": "2026-12-26",
+     "published": "2026-12-26T08:44:00.000Z",
+     "title": "tagesschau in 100 Sekunden",
+     "mime": "audio/mpeg",
+     "description": "tagesschau in 100 Sekunden",
+     "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1226/AU-20261226-0944-3100.mp3",
+     "link": "https://www.tagesschau.de/tagesschau_in_100_sekunden/audio-3678064.html",
+     "duration": "00:02:00",
+     "headline": "Neue Angriffe in Ukraine und Unwetter weltweit",
+     "summaryEn": "Russian attacks on Ukraine resumed after a ceasefire, Finland reported an airspace breach, a digital manager warned of AI dependency, heavy snow hit the Alps, and deadly floods struck Ecuador.",
+     "transcript": "Neue Angriffe auf Ukraine nach Ende der Waffenruhe. Laut dem Kiewer Bürgermeister Klitschko wurde die Hauptstadt mit Raketen attackiert und es gab Explosionen. Die Militärverwaltung berichtet von Schäden an einem Wohnblock. Am späten Freitagabend war die zweitägige Waffenruhe ausgelaufen, Russland lehnte eine Verlängerung ab.\n\nFinnland meldet eine erneute Verletzung seines Luftraums durch Russland. Nach Angaben des Verteidigungsministers soll ein russisches Militärflugzeug nahe Porvoo in finnisches Gebiet eingedrungen sein. Schon am Mittwoch war über Finnland ein russisches Flugobjekt abgeschossen worden. Laut der Regierung handelte es sich offenbar um einen mit Sprengstoff bestückten Marschflugkörper.\n\nDigitalmanager warnt vor Abhängigkeiten bei Künstlicher Intelligenz. Dem Kölner Stadt-Anzeiger sagte Wildberger, neben den Risiken durch KI gebe es auch die Gefahr, in eine Abhängigkeit von den USA oder China zu geraten. Deutschland müsse daher aktiv an der Entwicklung teilnehmen. Wildberger forderte darüber hinaus eine internationale Sicherheitsarchitektur, die Welt dürfe kein gigantisches Testlabor werden.\n\nBis zu einem Meter Neuschnee in den Alpen. Vor allem die Hochlagen in Österreich sind betroffen. In Tirol mussten Straßen gesperrt werden, einige Orte sind mit dem Auto nicht mehr erreichbar. Außerdem warnen die Behörden vor großer Lawinengefahr. Es seien zahlreiche Abgänge zu erwarten.\n\nÜberschwemmungen in Ecuador. Dabei sind mindestens 17 Menschen ums Leben gekommen. Schwere Regenfälle in der nordwestlichen Küstenregion lösten Erdrutsche aus und rissen Häuser mit sich. Bereits Mitte Dezember hatte Ecuador wegen der Auswirkungen des Klimaphänomens El Niño einen dreimonatigen nationalen Notstand ausgerufen.\n\nDas Wetter: Heute meist bedeckt oder neblig-trüb, hier und da auch mal Sonnenschein, oft trocken, nur gelegentlich etwas Nieselregen. Höchstwerte 7 bis 13 Grad.",
+     "questions": [
+      {
+       "q": "Was geschah laut der Meldung am späten Freitagabend?",
+       "options": [
+        "Kiew wurde erstmals mit Raketen beschossen.",
+        "Die zweitägige Waffenruhe lief aus.",
+        "Russland stimmte einer Verlängerung zu.",
+        "Die Militärverwaltung ordnete Evakuierungen an."
+       ],
+       "answer": 1,
+       "explain": "The report states that the two-day ceasefire expired late on Friday evening and Russia rejected an extension."
+      },
+      {
+       "q": "Worum handelte es sich bei dem am Mittwoch über Finnland abgeschossenen Flugobjekt?",
+       "options": [
+        "Um ein bemanntes russisches Militärflugzeug.",
+        "Um eine unbewaffnete Aufklärungsdrohne.",
+        "Um einen mit Sprengstoff bestückten Marschflugkörper.",
+        "Um einen zivilen Spionageballon."
+       ],
+       "answer": 2,
+       "explain": "According to the Finnish government, the object shot down on Wednesday was an explosive-laden cruise missile."
+      },
+      {
+       "q": "Vor welcher geopolitischen Gefahr warnte Digitalmanager Wildberger in Bezug auf KI?",
+       "options": [
+        "Vor einem weltweiten Mangel an IT-Fachkräften.",
+        "Vor zu hohen Entwicklungskosten für deutsche Firmen.",
+        "Vor einem Missbrauch von KI in Testlaboren.",
+        "Vor einer Abhängigkeit von den USA oder China."
+       ],
+       "answer": 3,
+       "explain": "Wildberger warned that Germany risks becoming dependent on the US or China if it does not actively participate in AI development."
+      },
+      {
+       "q": "Welche konkrete Auswirkung hatte der Neuschnee in Tirol?",
+       "options": [
+        "Einige Orte sind mit dem Auto nicht mehr erreichbar.",
+        "Der gesamte Bahnverkehr in Österreich wurde gestoppt.",
+        "Zahlreiche Hotels mussten vorsorglich evakuiert werden.",
+        "Alle Bergpässe wurden bis zum Frühjahr gesperrt."
+       ],
+       "answer": 0,
+       "explain": "Road closures in Tyrol left several places inaccessible by car."
+      },
+      {
+       "q": "Warum hatte Ecuador bereits Mitte Dezember den Notstand ausgerufen?",
+       "options": [
+        "Wegen politischer Proteste in den Küstenstädten.",
+        "Wegen der Auswirkungen des Klimaphänomens El Niño.",
+        "Wegen eines schweren Erdbebens im Nordwesten.",
+        "Wegen eines Vulkanausbruchs in den Anden."
+       ],
+       "answer": 1,
+       "explain": "Ecuador declared a three-month national emergency in mid-December due to the effects of the El Niño climate phenomenon."
+      }
+     ],
+     "model": "gemini-3.8-flash"
+    },
     {
      "id": "ts100-202612250851",
      "date": "2026-12-25",
