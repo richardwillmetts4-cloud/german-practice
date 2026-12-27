@@ -1,10 +1,82 @@
 {
- "updated": "2026-12-26T10:40:08.767Z",
+ "updated": "2026-12-27T10:45:01.665Z",
  "sources": {
   "ts100": {
    "name": "Tagesschau in 100 Sekunden",
    "speed": "Normal speed",
    "episodes": [
+    {
+     "id": "ts100-202612270851",
+     "date": "2026-12-27",
+     "published": "2026-12-27T08:51:00.000Z",
+     "title": "tagesschau in 100 Sekunden",
+     "mime": "audio/mpeg",
+     "description": "tagesschau in 100 Sekunden",
+     "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1227/AU-20261227-0951-0300.mp3",
+     "link": "https://www.tagesschau.de/tagesschau_in_100_sekunden/audio-3679230.html",
+     "duration": "00:02:06",
+     "headline": "Ausschreitungen, Militäreinsatz, Spritpreisdeckel und Unwetter",
+     "summaryEn": "Protests in Israel, US military rumours in Cuba, a fuel price cap dispute in Germany, and severe floods in Paraguay.",
+     "transcript": "Ausschreitungen bei Protesten in Israel: Anhänger des ehemaligen Premierministers Netanyahu blockierten eine Stadtautobahn in Tel Aviv und randalierten. Die Polizei setzte Wasserwerfer ein. Mindestens 31 Polizisten wurden verletzt. Netanyahu hatte zu Protesten aufgerufen und den Sturz der neuen Regierung gefordert.\n\nSerbien wählt neuen Präsidenten: Es geht dabei um die Nachfolge von Alexander Vucic. Er war vorzeitig zurückgetreten, um stattdessen Ministerpräsident zu werden. Seine rechtsnationalistische serbische Fortschrittspartei hatte die Wahl dann aber verloren. Als Favorit gilt der Universitätsprofessor Sajcic von der Studentenliste, die im Oktober bereits die Parlamentswahl gewonnen hatte.\n\nSpekulationen über möglichen Militäreinsatz der USA in Kuba: Die US-Luftwaffe hat Medienberichten zufolge mehrere Tankflugzeuge nach Florida verlegt. Zudem wurde ein US-Kriegsschiff vor dem nahegelegenen Karibikstaat gesichtet. Kubas Präsident Diaz-Canel erklärte, sein Land würde sich im Falle eines Angriffs nicht ergeben. US-Präsident Trump will einen Machtwechsel in dem kommunistischen Land.\n\nRehlinger zweifelt an Entlastung durch Spritpreisdeckel: Die saarländische SPD-Ministerpräsidentin befürchtet, dass er nur eine minimale Wirkung haben wird. Sie wirft Bundeswirtschaftsministerin Reiche von der CDU vor, nicht wirksam handeln zu wollen. Der Spritpreisdeckel tritt am 6. Januar in Kraft und sieht einen verbindlichen Höchstpreis an Tankstellen vor.\n\nHochwasser bedroht Tausende Menschen in Paraguay: Präsident Aliana rief die knapp 7500 Einwohner der Stadt Alberdi dazu auf, den Ort zu verlassen. Der Pegel des Flusses Paraguay steigt täglich um rund 20 cm und nur eine Straße führt aus der Stadt hinaus. In dem südamerikanischen Land haben die Folgen des Wetterphänomens El Nino bereits zu etwa 30 Todesopfern geführt.\n\nDas Wetter: Heute im Südosten zunächst Regen, ansonsten ein Wechsel aus vielen Wolken und etwas Sonne mit ein paar Schauern, im höheren Bergland als Schnee, 4 bis 10 Grad.",
+     "questions": [
+      {
+       "q": "Wie viele Polizisten wurden bei den Ausschreitungen in Israel verletzt?",
+       "options": [
+        "Mindestens 31 Polizisten",
+        "Etwa 15 Polizisten",
+        "Genau 50 Polizisten",
+        "Weniger als 10 Polizisten"
+       ],
+       "answer": 0,
+       "explain": "The transcript states that at least 31 policemen were injured during the protests."
+      },
+      {
+       "q": "Wer gilt als Favorit bei der serbischen Präsidentschaftswahl?",
+       "options": [
+        "Alexander Vucic",
+        "Ein Vertreter der Fortschrittspartei",
+        "Der Universitätsprofessor Sajcic",
+        "Ein ehemaliger Ministerpräsident"
+       ],
+       "answer": 2,
+       "explain": "University professor Sajcic from the student list is mentioned as the favorite."
+      },
+      {
+       "q": "Welches Militärfahrzeug wurde vor Kuba gesichtet?",
+       "options": [
+        "Ein US-Kriegsschiff",
+        "Ein russisches U-Boot",
+        "Ein kubanischer Kampfjet",
+        "Ein britisches Patrouillenboot"
+       ],
+       "answer": 0,
+       "explain": "The report mentions that a US warship was spotted off the Caribbean state."
+      },
+      {
+       "q": "Wann tritt der Spritpreisdeckel in Kraft?",
+       "options": [
+        "Am 1. Januar",
+        "Am 6. Januar",
+        "Am 15. Januar",
+        "Am Ende des Monats"
+       ],
+       "answer": 1,
+       "explain": "The fuel price cap comes into force on January 6th according to the news."
+      },
+      {
+       "q": "Wie viele Todesopfer hat das Wetterphänomen El Nino in Paraguay bereits gefordert?",
+       "options": [
+        "Etwa 10",
+        "Genau 50",
+        "Etwa 30",
+        "Mehr als 100"
+       ],
+       "answer": 2,
+       "explain": "The speaker mentions that El Nino has already led to about 30 deaths."
+      }
+     ],
+     "model": "gemini-flash-lite-latest"
+    },
     {
      "id": "ts100-202612260844",
      "date": "2026-12-26",
