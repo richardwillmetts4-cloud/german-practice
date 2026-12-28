@@ -1,10 +1,82 @@
 {
- "updated": "2026-12-27T10:45:01.665Z",
+ "updated": "2026-12-28T12:25:59.109Z",
  "sources": {
   "ts100": {
    "name": "Tagesschau in 100 Sekunden",
    "speed": "Normal speed",
    "episodes": [
+    {
+     "id": "ts100-202612280851",
+     "date": "2026-12-28",
+     "published": "2026-12-28T08:51:00.000Z",
+     "title": "tagesschau in 100 Sekunden",
+     "mime": "audio/mpeg",
+     "description": "tagesschau in 100 Sekunden",
+     "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1228/AU-20261228-0951-1500.mp3",
+     "link": "https://www.tagesschau.de/tagesschau_in_100_sekunden/audio-3680638.html",
+     "duration": "00:02:12",
+     "headline": "Nachrichten in 100 Sekunden",
+     "summaryEn": "The bulletin covers a US military strike in Cuba, a residential building collapse in Leverkusen, German business sentiment, the presidential election in Serbia, and an ISS repair mission.",
+     "transcript": "US-Militär startet Angriff auf Kuba. Auf seiner Plattform Truth Social teilte US-Präsident Trump mit, es habe sich um einen Präzisionsschlag gehandelt. Demnach wurden Militäranlagen in der Hauptstadt Havanna zerstört. Ziel sei es gewesen, das Drohnen- und Raketenprogramm des Karibikstaats zu zerstören, so Trump.\n\nMehrfamilienhaus in Leverkusen eingestürzt. Laut NRW-Innenminister Reul gibt es bisher vier Verletzte und einen Toten. Die Polizei hatte zuvor von elf Vermissten gesprochen. Das Unglück ereignete sich gegen 3:30 Uhr im Stadtteil Alkenrat. Die Ursache ist noch nicht bekannt. Vor dem Einsturz des vierstöckigen Gebäudes hatte es eine Explosion im oberen Bereich gegeben.\n\nStimmung in deutschen Unternehmen hält sich etwas auf. Das Institut der Deutschen Wirtschaft hat 50 Branchenverbände befragt. Fast die Hälfte erwartet demnach eine steigende Produktion, neun einen Rückgang. Allerdings gehen die meisten Verbände von einem stellen Abbau aus, nur fünf erwarten zusätzliche Jobs.\n\nSeic gewinnt Präsidentschaftswahl in Serbien. Der Kandidat der Studentenbewegung kommt laut vorläufigem Endergebnis auf knapp 85 % der Stimmen. Er steht für Rechtsstaatlichkeit und Korruptionsbekämpfung. Die Partei des langjährigen autoritären Machthabers Vucic hatte die Wahl boykottiert, die Beteiligung lag daher nur bei 32 %.\n\nReparatur an der Raumstation ISS dauert länger als geplant. Für das defekte Kältesystem ist laut der US-Raumfahrtbehörde NASA ein dritter Außeneinsatz nötig. Zwei Astronauten bauten gestern zwar eine neue Pumpe ein, schafften es zeitlich aber nicht mehr, die Kühlmittelleitungen anzuschließen.\n\nDas Wetter hat im Süden meistens bedeckt und zeitweise Regen. Im Norden und in der Mitte wechselhaft mit vielen Wolken, ab und zu etwas Sonne und Schauer, lebhafter Wind, 5 bis 12 Grad.",
+     "questions": [
+      {
+       "q": "Was war das Ziel des US-Angriffs auf Kuba laut Trump?",
+       "options": [
+        "Das Raketenprogramm zu zerstören",
+        "Regierungsgebäude einzunehmen",
+        "Truppen an der Grenze zu stoppen",
+        "Häfen und Flughäfen zu blockieren"
+       ],
+       "answer": 0,
+       "explain": "Trump stated the goal was to destroy the drone and missile program."
+      },
+      {
+       "q": "Wann ereignete sich das Unglück im Leverkusener Mehrfamilienhaus?",
+       "options": [
+        "Gegen Mitternacht",
+        "Gegen 3:30 Uhr",
+        "Gegen 5:00 Uhr",
+        "Gegen 7:00 Uhr"
+       ],
+       "answer": 1,
+       "explain": "The disaster happened around 3:30 in the morning."
+      },
+      {
+       "q": "Wie viele Branchenverbände wurden vom Institut der Deutschen Wirtschaft befragt?",
+       "options": [
+        "25",
+        "40",
+        "50",
+        "100"
+       ],
+       "answer": 2,
+       "explain": "The institute surveyed 50 industry associations."
+      },
+      {
+       "q": "Wie hoch war die Wahlbeteiligung bei der Präsidentschaftswahl in Serbien?",
+       "options": [
+        "32 %",
+        "50 %",
+        "68 %",
+        "85 %"
+       ],
+       "answer": 0,
+       "explain": "Voter turnout was only at 32 % due to the boycott."
+      },
+      {
+       "q": "Wie viele Außeneinsätze sind für das defekte Kältesystem an der ISS insgesamt nötig?",
+       "options": [
+        "Einer",
+        "Zwei",
+        "Drei",
+        "Vier"
+       ],
+       "answer": 2,
+       "explain": "NASA stated a third spacewalk is necessary."
+      }
+     ],
+     "model": "gemini-flash-lite-latest"
+    },
     {
      "id": "ts100-202612270851",
      "date": "2026-12-27",
