@@ -1,10 +1,82 @@
 {
- "updated": "2026-12-28T12:25:59.109Z",
+ "updated": "2026-12-29T11:36:44.492Z",
  "sources": {
   "ts100": {
    "name": "Tagesschau in 100 Sekunden",
    "speed": "Normal speed",
    "episodes": [
+    {
+     "id": "ts100-202612290945",
+     "date": "2026-12-29",
+     "published": "2026-12-29T09:45:00.000Z",
+     "title": "tagesschau in 100 Sekunden",
+     "mime": "audio/mpeg",
+     "description": "tagesschau in 100 Sekunden",
+     "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1229/AU-20261229-1045-2700.mp3",
+     "link": "https://www.tagesschau.de/tagesschau_in_100_sekunden/audio-3682810.html",
+     "duration": "00:02:48",
+     "headline": "Tagesschau in 100 Sekunden",
+     "summaryEn": "The bulletin covers the situation in Cuba, the debate over US military actions, a deadly house collapse in Leverkusen, and the sales and weather for New Year's Eve.",
+     "transcript": "Guten Morgen, ich begrüße Sie zur Tagesschau.\n\nKubas Präsident ruft nach Angriff auf Havanna zu Widerstand gegen USA auf. Verhandlungen unter Druck schloss Diaz-Canel aus. International steht die US-Regierung in der Kritik. China und Russland haben für heute eine Sitzung des UN-Sicherheitsrates beantragt. Mehrere Länder riefen die US-Regierung zu Zurückhaltung auf. Unterstützung bekam Trump dagegen aus Kolumbien und Argentinien.\n\nDemonstrationen nach US-Militärschlag auf Kuba. In Berlin protestierten mehrere hundert Menschen vor der amerikanischen Botschaft. Weltweit kritisierten Menschen den Angriff, während viele Exilkubaner in den USA den Militärschlag weiter feiern.\n\nZweifel an Rechtmäßigkeit des US-Angriffs. Der außenpolitische Sprecher der Unionsfraktion Hardt sagte im ARD-Morgenmagazin, er glaube, dass US-Präsident Trump keine ausreichenden Beweise habe, die den Angriff rechtlich rechtfertigen könnten. Hardt begrüßte aber die zurückhaltende Reaktion der Bundesregierung.\n\nIch find's klug, dass nicht nur die deutsche Bundesregierung, sondern die gesamte Europäische Union dem Partner Amerika die Chance gibt, darzulegen, warum man es für völkerrechtskonform hält. Das haben wir bei der Venezuela-Frage übrigens auch so gehalten. Das Ergebnis war, dass die Bundesregierung gesagt hat, wir sind nicht überzeugt von den Argumenten. Zu Deutsch, es war nicht völkerrechtlich gerechtfertigt. Ich sehe im Blick auf das, was gestern morgen geschehen ist in Havanna, auch wenig Anhaltspunkte dafür, dass es sich tatsächlich im Sinne des Völkerrechts um eine legitime Verteidigungsmaßnahme gehandelt hat.\n\nNach dem Hauseinsturz in Leverkusen mit zwei Toten gehen die Rettungskräfte derzeit noch von sechs Vermissten aus. Rettungskräfte suchen auch heute in den Trümmern nach Überlebenden. In der Nacht zu Montag war das vierstöckige Wohnhaus eingestürzt. Die Ursache ist noch unklar. Die Ermittler gehen von Vorsatz oder Fahrlässigkeit aus. Noch gibt es keinen konkreten Tatverdächtigen. Bisher wurden vier Menschen gerettet, drei sind im Krankenhaus.\n\nBundesweiter Verkauf von Feuerwerk für Silvester hat begonnen. Mancherorts bildeten sich lange Schlangen schon vor der Öffnung der Läden. Die Branche rechnet mit ähnlich hohen Umsatzzahlen wie in den vergangenen Jahren. Der Handelsverband Deutschland appellierte, Feuerwerk keinesfalls auf dem Schwarzmarkt zu kaufen. Polizisten, Ärzte, sowie Umwelt- und Tierschützer fordern seit Jahren ein Verbot von privatem Feuerwerk.\n\nDas Wetter: heute meist viele Wolken und gebietsweise etwas Regen, in den Hochlagen etwas Schnee. Im Norden und Nordosten häufiger Regen und windig. In Alpennähe freundlich, 4 bis 12 Grad.",
+     "questions": [
+      {
+       "q": "Wie reagierte Kubas Präsident auf den US-Angriff?",
+       "options": [
+        "Er suchte direkte Verhandlungen",
+        "Er rief zum Widerstand auf",
+        "Er bat um internationale Hilfe",
+        "Er schloss Gespräche aus"
+       ],
+       "answer": 1,
+       "explain": "The transcript states he called for resistance against the USA."
+      },
+      {
+       "q": "Was bemängelte der Unionspolitiker Hardt am US-Angriff?",
+       "options": [
+        "Die fehlenden Beweise",
+        "Den Zeitpunkt des Schlags",
+        "Die schlechte Koordination",
+        "Den mangelnden Erfolg"
+       ],
+       "answer": 0,
+       "explain": "Hardt stated that Trump lacked sufficient evidence to justify the attack."
+      },
+      {
+       "q": "Wie viele Menschen gelten nach dem Hauseinsturz in Leverkusen noch als vermisst?",
+       "options": [
+        "Vier",
+        "Zwei",
+        "Sechs",
+        "Drei"
+       ],
+       "answer": 2,
+       "explain": "Rescue forces assume six people are still missing."
+      },
+      {
+       "q": "Wovor warnt der Handelsverband Deutschland im Zusammenhang mit Feuerwerk?",
+       "options": [
+        "Vor dem Kauf auf dem Schwarzmarkt",
+        "Vor Verletzungen durch alte Böller",
+        "Vor steigenden Preisen im Handel",
+        "Vor illegalem Import aus dem Ausland"
+       ],
+       "answer": 0,
+       "explain": "The trade association explicitly warned against buying fireworks on the black market."
+      },
+      {
+       "q": "Welche Höchsttemperaturen werden für das Wetter vorhergesagt?",
+       "options": [
+        "2 bis 10 Grad",
+        "4 bis 12 Grad",
+        "0 bis 8 Grad",
+        "6 bis 14 Grad"
+       ],
+       "answer": 1,
+       "explain": "The weather forecast mentions highs of 4 to 12 degrees."
+      }
+     ],
+     "model": "gemini-flash-lite-latest"
+    },
     {
      "id": "ts100-202612280851",
      "date": "2026-12-28",
