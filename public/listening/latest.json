@@ -1,10 +1,82 @@
 {
- "updated": "2026-12-29T11:36:44.492Z",
+ "updated": "2026-12-30T11:14:43.962Z",
  "sources": {
   "ts100": {
    "name": "Tagesschau in 100 Sekunden",
    "speed": "Normal speed",
    "episodes": [
+    {
+     "id": "ts100-202612300944",
+     "date": "2026-12-30",
+     "published": "2026-12-30T09:44:00.000Z",
+     "title": "tagesschau in 100 Sekunden",
+     "mime": "audio/mpeg",
+     "description": "tagesschau in 100 Sekunden",
+     "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1230/AU-20261230-1044-3800.mp3",
+     "link": "https://www.tagesschau.de/tagesschau_in_100_sekunden/audio-3685008.html",
+     "duration": "00:02:16",
+     "headline": "Tagesschau: Kuba-Gespräche, Hauseinsturz, Gefangenenaustausch und Rüstungsermittlungen",
+     "summaryEn": "The bulletin covers US talks with Cuba, fatal building collapse in Leverkusen, prisoner exchanges between Russia and Ukraine, federal investigations into a planned arson attack in Baden-Württemberg, and rising co-payments for medicine.",
+     "transcript": "Guten Tag, ich begrüße Sie zur Tagesschau.\n\nUSA führen offenbar Gespräche mit Kuba. Präsident Trump sagte in Mar-a-Lago, Außenminister Rubio sei mit der kommunistischen Führung dort in Kontakt. Ziel sei ein freies Kuba, so Trump. Es gehe unter anderem darum, den Kommunismus zu vertreiben. Bisher hatte er erklärt, der Angriff auf Havanna sei erfolgt, um kubanischen Militäraktionen zuvorzukommen.\n\nAcht Tote durch Hauseinsturz in Leverkusen. In der Nacht konnten die letzten vier Vermissten nur noch tot geborgen werden. Die Aufräumarbeiten dauern an. Gegen einen Hausbewohner besteht ein Anfangsverdacht, die Explosion herbeigeführt zu haben. Geprüft wird laut Ermittlern auch, ob es sich um eine Beziehungstat handelte. Der Mann liegt schwer verletzt im Krankenhaus.\n\nRussland und Ukraine wollen Gefangene austauschen. Heute und morgen sollen je 700 Menschen freikommen. In der Nacht meldete die Ukraine erneut russische Angriffe mit mindestens einem Toten. Am Abend soll dann eine weitere Waffenruhe in Kraft treten. Vorgesehen ist, dass sie bis zum 1. Januar gilt.\n\nBundesanwaltschaft übernimmt Ermittlungen nach mutmaßlich geplantem Brandanschlag auf Rüstungsunternehmen in Baden-Württemberg. Vor gut einer Woche hatte die Polizei zwei Männer aus Lettland festgenommen. Sie stehen im Verdacht, einen Anschlag auf eine Firma geplant zu haben, in der Drohnenteile für die Ukraine produziert werden. Wegen der besonderen Bedeutung des Falls habe nun Karlsruhe die Ermittlungen übernommen, teilte die Behörde mit.\n\nKritik an höheren Zuzahlungen für Medikamente. Der Verbraucherzentrale Bundesverband erklärte, es gebe eine deutliche Unwucht zulasten von Patientinnen und Patienten. Richtiger wäre, das Geld im Gesundheitssystem insgesamt besser zu steuern. Zum Jahreswechsel steigen die Zuzahlungen für gesetzlich Versicherte auf bis zu 15 Euro, um die Kassenbeiträge stabil zu halten.\n\nDas Wetter: Heute an der Nordsee und südlich der Donau freundliche Abschnitte, sonst vor allem im Westen und Norden regnerisch, dazu weht Südwestwind bei Temperaturen bis zu 11 Grad.",
+     "questions": [
+      {
+       "q": "Was nannte Donald Trump laut Bericht als Absicht hinter den Gesprächen mit Kuba?",
+       "options": [
+        "Wirtschaftssanktionen im Gegenzug für Wahlen aufzuheben",
+        "Den Kommunismus zu vertreiben und ein freies Kuba zu erreichen",
+        "Eine diplomatische Entschuldigung für Angriffe zu fordern",
+        "Einen Gefangenenaustausch politischer Häftlinge zu vereinbaren"
+       ],
+       "answer": 1,
+       "explain": "Trump stated that the goal is a free Cuba and, among other things, driving out communism."
+      },
+      {
+       "q": "Welcher Verdacht wird in Bezug auf den Hauseinsturz in Leverkusen geprüft?",
+       "options": [
+        "Dass ein Bewohner die Explosion im Rahmen einer Beziehungstat herbeiführte",
+        "Dass die Gasleitungen des Gebäudes seit Jahren mangelhaft gewartet wurden",
+        "Dass Bauarbeiten am Nachbargrundstück das Fundament beschädigt haben",
+        "Dass ein terroristischer Hintergrund für die Detonation vorliegt"
+       ],
+       "answer": 0,
+       "explain": "Investigators have an initial suspicion against a resident for causing the explosion and are checking whether it was an interpersonal/relationship crime ('Beziehungstat')."
+      },
+      {
+       "q": "Wie viele Gefangene sollen laut Vereinbarung zwischen Russland und der Ukraine jeweils pro Tag freikommen?",
+       "options": [
+        "Insgesamt 1.000 Gefangene",
+        "Je 350 Personen",
+        "Je 700 Menschen",
+        "Bis zu 1.400 Personen pro Seite"
+       ],
+       "answer": 2,
+       "explain": "The report specifies that 700 people are scheduled to be released each day ('je 700 Menschen')."
+      },
+      {
+       "q": "Warum zog die Bundesanwaltschaft in Karlsruhe die Ermittlungen in Baden-Württemberg an sich?",
+       "options": [
+        "Weil die Landespolizei personell überlastet war",
+        "Wegen der besonderen Bedeutung des Kriminalfalls",
+        "Da die verdächtigen Letten bereits ins Ausland geflohen waren",
+        "Weil ein Mitglied der Bundesregierung direkt bedroht wurde"
+       ],
+       "answer": 1,
+       "explain": "The federal prosecutor's office took over the case due to the special importance of the case ('wegen der besonderen Bedeutung des Falls')."
+      },
+      {
+       "q": "Auf welchen Betrag steigen die Zuzahlungen für verschreibungspflichtige Medikamente zum Jahreswechsel?",
+       "options": [
+        "Um pauschal 5 Euro pro Quartal",
+        "Auf bis zu 15 Euro",
+        "Auf höchstens 10 Euro pro Rezept",
+        "Um durchschnittlich 12 Prozent"
+       ],
+       "answer": 1,
+       "explain": "The report states that co-payments for statutory health insurance patients will increase up to 15 euros ('auf bis zu 15 Euro')."
+      }
+     ],
+     "model": "gemini-flash-latest"
+    },
     {
      "id": "ts100-202612290945",
      "date": "2026-12-29",
@@ -650,76 +722,6 @@
       }
      ],
      "model": "gemini-flash-latest"
-    },
-    {
-     "id": "ts100-202612200824",
-     "date": "2026-12-20",
-     "published": "2026-12-20T08:24:00.000Z",
-     "title": "tagesschau in 100 Sekunden",
-     "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1220/AU-20261220-0924-3500.mp3",
-     "link": "https://www.tagesschau.de/tagesschau_in_100_sekunden/audio-3667590.html",
-     "duration": "00:02:03",
-     "headline": "Tagesschau in 100 Sekunden",
-     "summaryEn": "The bulletin covers German coalition readiness, Israeli protests, an explosion in Serbia, heavy rain in Ecuador, and weekend Bundesliga results.",
-     "transcript": "Guten Tag, hier ist die Tagesschau in 100 Sekunden.\n\nÖzdemir drängt auf Kompromissbereitschaft bei möglichem AFD-Verbotsverfahren. Bund und Länder sollten bei der Prüfung eines Antrags nicht über das Ob, sondern über das Wie einer Zusammenarbeit sprechen, sagte Baden-Württembergs Ministerpräsident Kretschmann am Sonntag. Bundesinnenminister Dobrindt hält die vom Bundesrat beschlossene Arbeitsgruppe für den falschen Weg. Er setzt auf ein Experten-Gremium mit sechs Richtern.\n\nWieder Proteste in Israel gegen neue Regierung unter Premier Netanjahu. In Tel Aviv versammelten sich tausende Menschen, hunderte blockierten die Stadtautobahn und entzündeten Feuer. Es kam zu Ausschreitungen. Der frühere Premier Netanjahu rief seine Anhänger in einer Videoansprache auf, so lange zu demonstrieren, bis Eisenkots Koalition gestürzt sei.\n\nUS-Geheimdienste vermuten Moskau hinter Explosionskatastrophe in Serbien. Das berichtet die New York Times unter Berufung auf US-Regierungsvertreter. Bei der Explosion in einem Sprengstoffwerk südwestlich von Belgrad waren vergangenes Wochenende 16 Menschen getötet und mehr als 1700 verletzt worden. Viele umliegende Häuser wurden zerstört.\n\nTote nach schweren Regenferien in Ecuador. Mindestens 12 Menschen kamen ums Leben, zahlreiche weitere werden noch vermisst. Die extremen Niederschläge ließen Flüsse über die Ufer treten und lösten Erdrutsche aus. Erst vor wenigen Tagen hatte die Regierung wegen des Wetterphänomens El Niño den nationalen Notstand ausgerufen.\n\nDie Samstagspartien vom 14. Spieltag der Fußball-Bundesliga. Im Abendspiel schlägt Leipzig Dortmund 2:0. Zuvor spielten Leverkusen-Frankfurt 4:1, Augsburg-Paderborn 3:2, Mainz-Köln 2:2 und Elversberg-Hamburg 1:1.\n\nDas Wetter: Heute in der Osthälfte oft stark bewölkt und gebietsweise Regen, im Südosten anfangs gefrierender Regen möglich, sonst nur örtlich etwas Regen und neben dichten Wolken auch Sonnenschein. 2 bis 12 Grad.",
-     "questions": [
-      {
-       "q": "Wer drängt laut Kretschmann bei einem AFD-Verbotsverfahren auf das Wie statt das Ob?",
-       "options": [
-        "Bund und Länder",
-        "Die FDP",
-        "Das Bundesverfassungsgericht",
-        "Die Grünen"
-       ],
-       "answer": 0,
-       "explain": "Bund und Länder sollten laut Kretschmann über das Wie einer Zusammenarbeit sprechen."
-      },
-      {
-       "q": "Wo versammelten sich Tausende von Menschen zu Protesten gegen die Regierung Netanjahu?",
-       "options": [
-        "In Jerusalem",
-        "In Haifa",
-        "In Tel Aviv",
-        "In Beersheba"
-       ],
-       "answer": 2,
-       "explain": "In Tel Aviv versammelten sich tausende Menschen."
-      },
-      {
-       "q": "Wer vermutet Moskau hinter der Explosionskatastrophe in Serbien laut New York Times?",
-       "options": [
-        "US-Regierungsvertreter",
-        "Das serbische Parlament",
-        "Die EU-Kommission",
-        "Ukrainische Geheimdienste"
-       ],
-       "answer": 0,
-       "explain": "Die New York Times beruft sich auf US-Regierungsvertreter."
-      },
-      {
-       "q": "Welches Wetterphänomen führte zum ausgerufenen Notstand in Ecuador?",
-       "options": [
-        "La Niña",
-        "El Niño",
-        "Ein Orkan",
-        "Eine Hitzewelle"
-       ],
-       "answer": 1,
-       "explain": "Die Regierung rief wegen des Wetterphänomens El Niño den Notstand aus."
-      },
-      {
-       "q": "Wie endete das Bundesligaspiel zwischen Leipzig und Dortmund am Samstagabend?",
-       "options": [
-        "2:1",
-        "1:1",
-        "0:0",
-        "2:0"
-       ],
-       "answer": 3,
-       "explain": "Im Abendspiel schlug Leipzig Dortmund mit 2:0."
-      }
-     ],
-     "model": "gemini-flash-lite-latest"
     }
    ]
   },
