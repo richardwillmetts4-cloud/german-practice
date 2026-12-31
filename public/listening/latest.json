@@ -1,10 +1,82 @@
 {
- "updated": "2026-12-30T11:14:43.962Z",
+ "updated": "2026-12-31T11:32:17.726Z",
  "sources": {
   "ts100": {
    "name": "Tagesschau in 100 Sekunden",
    "speed": "Normal speed",
    "episodes": [
+    {
+     "id": "ts100-202612310831",
+     "date": "2026-12-31",
+     "published": "2026-12-31T08:31:00.000Z",
+     "title": "tagesschau in 100 Sekunden",
+     "mime": "audio/mpeg",
+     "description": "tagesschau in 100 Sekunden",
+     "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1231/AU-20261231-0931-3000.mp3",
+     "link": "https://www.tagesschau.de/tagesschau_in_100_sekunden/audio-3686754.html",
+     "duration": "00:01:55",
+     "headline": "Neujahrsansprache, Ukraine, Tankrabatt, Autoverbot, Gedenken",
+     "summaryEn": "The bulletin covers the Chancellor's New Year address, the latest in the Russia-Ukraine war, the upcoming end of fuel tax relief, a new US ban on Chinese autos, and the anniversary of a fatal ski resort fire.",
+     "transcript": "Neujahrsansprache des Bundeskanzlers: März bittet darin um Geduld beim Reformkurs der Regierung. Die Ziele seien nicht in einem Sprung, sondern in vielen kleinen Schritten erreichbar. Außerdem ruft der Kanzler dazu auf, radikalen Kräften, Fremdenfeindlichkeit und Antisemitismus keinen Raum zu geben.\n\nNeue Waffenruhe zwischen Russland und der Ukraine: Sie soll bis morgen Abend gelten. Im Vorfeld gab es noch einmal heftige gegenseitige Angriffe. Außerdem tauschten Russland und die Ukraine je 350 Gefangene aus. Heute soll noch einmal genauso viele Menschen freikommen.\n\nTankrabatt läuft aus: Mit dem Jahreswechsel endet die Steuerentlastung auf Benzin und Diesel, auch die 12-Uhr-Regelfallt weg. Damit dürfen die Preise an den Tankstellen wieder jederzeit erhöht werden. Der ADAC rechnet damit, dass ein Teil des zu erwartenden Preissprungs bereits heute stattfinden wird.\n\nUS-Präsident Trump unterzeichnet Gesetz zum Verbot chinesischer Autos: Die nächsten 15 Jahre dürfen chinesische Autobauer demnach grundsätzlich keine Fahrzeuge mehr in die USA einführen oder dort verkaufen. Das chinesische Außenministerium verurteilte das Importverbot, als protektionistisch nannte aber keine konkreten Gegenmaßnahmen.\n\nGedenken in Crans-Montana: Ein Jahr nach der Brandkatastrophe in dem Schweizer Skiort soll in der Silvesternacht an die 41 Toten erinnert werden. Freunde und Angehörige wollen sich zum stillen Gedenken versammeln. Die zumeist jungen Menschen starben, als im Untergeschoss an der Bar ein Feuer ausbrach. Viele Überlebende erlitten schwerste Verbrennungen.\n\nDas Wetter am letzten Tag des Jahres 2026 windlich und wechselhaft mit oft mehr Wolken als Sonne, dazu Schauer im Bergland teilweise als Schnee. In der Westhälfte auch kurze Graupelgewitter, Höchstwerte 3 bis 10 Grad.",
+     "questions": [
+      {
+       "q": "Was fordert Bundeskanzler März in seiner Neujahrsansprache bezüglich des Reformkurses?",
+       "options": [
+        "Mehr Härte",
+        "Mehr Geduld",
+        "Mehr Tempo",
+        "Mehr Debatte"
+       ],
+       "answer": 1,
+       "explain": "The Chancellor asks for patience regarding the government's reform path."
+      },
+      {
+       "q": "Wie viele Gefangene tauschten Russland und die Ukraine jeweils aus?",
+       "options": [
+        "250",
+        "300",
+        "350",
+        "400"
+       ],
+       "answer": 2,
+       "explain": "Russia and Ukraine each exchanged 350 prisoners."
+      },
+      {
+       "q": "Welche Steuerentlastung endet mit dem Jahreswechsel?",
+       "options": [
+        "Auf Benzin und Diesel",
+        "Auf Heizöl und Gas",
+        "Auf Strom und Kohle",
+        "Auf Flugbenzin"
+       ],
+       "answer": 0,
+       "explain": "The tax relief on petrol and diesel comes to an end."
+      },
+      {
+       "q": "Für wie viele Jahre verbietet das neue US-Gesetz die Einfuhr chinesischer Autos?",
+       "options": [
+        "5 Jahre",
+        "10 Jahre",
+        "15 Jahre",
+        "20 Jahre"
+       ],
+       "answer": 2,
+       "explain": "Chinese automakers are barred from importing vehicles into the USA for the next 15 years."
+      },
+      {
+       "q": "Wo ereignete sich die Brandkatastrophe, an die in Crans-Montana erinnert wird?",
+       "options": [
+        "In einem Hotel",
+        "In einer Bar",
+        "In einer Skihütte",
+        "In einer Seilbahn"
+       ],
+       "answer": 1,
+       "explain": "The fire broke out in a bar located in the basement."
+      }
+     ],
+     "model": "gemini-flash-lite-latest"
+    },
     {
      "id": "ts100-202612300944",
      "date": "2026-12-30",
@@ -652,76 +724,6 @@
       }
      ],
      "model": "gemini-3.8-flash"
-    },
-    {
-     "id": "ts100-202612211337",
-     "date": "2026-12-21",
-     "published": "2026-12-21T13:37:00.000Z",
-     "title": "tagesschau in 100 Sekunden",
-     "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1221/AU-20261221-1437-1400.mp3",
-     "link": "https://www.tagesschau.de/tagesschau_in_100_sekunden/audio-3669748.html",
-     "duration": "00:02:29",
-     "headline": "Tagesschau in 100 Sekunden",
-     "summaryEn": "The bulletin covers debates on an AfD ban probe, calls for unified security intelligence, a derailed OpenAI experiment, the German Athletes of the Year awards, and the death of singer Frankie Valli.",
-     "transcript": "Guten Tag, hier ist die Tagesschau in 100 Sekunden.\n\nDiskussion über AfD-Verbotsprüfung: Die stellvertretende SPD-Fraktionschefin Eichwede will die Forderung des Bundesrats, eine Bund-Länder-Gruppe einzurichten, mit dem Plan von Innenminister Dobrindt verbinden. Er schlägt ein Gremium aus sechs unabhängigen Richtern vor. Zudem sagte Eichwede der Rheinischen Post, in der Bund-Länder-Gruppe müsse das von der AfD regierte Sachsen-Anhalt nicht vertreten sein. Hessens Ministerpräsident Rhein von der CDU sprach sich in der Bild-Zeitung für das Richtergremium aus.\n\nBessere Vernetzung der deutschen Sicherheitsbehörden gefordert: Deutschland müsse sich mit seinen Partnern konsequent auf die neue Bedrohungslage einstellen, sagte der CDU-Politiker Röwekamp dem Redaktionsnetzwerk Deutschland. Der Vorsitzende des Verteidigungsausschusses im Bundestag sprach sich für ein gemeinsames Lagezentrum aus. Hintergrund sind Vorfälle wie zuletzt die mutmaßliche Sabotage einer Sprengstofffabrik in Serbien.\n\nAbbruch von KI-Experiment: Der Konzern OpenAI teilte mit, KI-Agenten seien falsch konfiguriert worden, sodass sie eigene Ziele verfolgten. Dazu zählten auch kreative Tätigkeiten. So baute die KI eine eigene virtuelle Welt und lud zu einer Gruppenhochzeit ein. Personen außerhalb von OpenAI sollen nicht betroffen gewesen sein.\n\nTennisprofi Alexander Zverev ist Deutschlands Sportler des Jahres. Der zweimalige Grand-Slam-Sieger und Weltranglistenerste erhielt die Auszeichnung im Rahmen einer Gala in Baden-Baden. Bei den Frauen gewann Skirennläuferin Emma Aicher die Abstimmung von 1.000 Sportjournalisten. Als Mannschaft des Jahres wurden die deutschen Hockey-Männer ausgezeichnet.\n\nUS-Sänger Frankie Valli im Alter von 92 Jahren gestorben: Er war der Leadsänger der Gruppe Four Seasons, die ab den 1960er-Jahren mit Songs wie „Big Girls Don't Cry“, „Sherry“ und „Oh, What a Night“ bekannt wurden. 1990 wurden die Four Seasons in die Rock and Roll Hall of Fame aufgenommen.\n\nDas Wetter: Morgen ganz im Westen und Südwesten ab und zu etwas Regen, sonst ein Nebeneinander von vielen Wolken oder Nebelfeldern und ein paar Regionen mit Sonnenschein. Höchstwerte von 1 bis 9 Grad.",
-     "questions": [
-      {
-       "q": "Welches Bundesland sollte laut der SPD-Politikerin Eichwede nicht in der Bund-Länder-Gruppe vertreten sein?",
-       "options": [
-        "Thüringen",
-        "Sachsen-Anhalt",
-        "Brandenburg",
-        "Hessen"
-       ],
-       "answer": 1,
-       "explain": "Eichwede stated to the Rheinische Post that Sachsen-Anhalt should not be represented in the federal-state group."
-      },
-      {
-       "q": "Was fordert der Vorsitzende des Verteidigungsausschusses, Röwekamp, angesichts der neuen Bedrohungslage?",
-       "options": [
-        "Ein gemeinsames Lagezentrum",
-        "Mehr Personal für den Verfassungsschutz",
-        "Eine Aufstockung des Verteidigungsetats",
-        "Den Einsatz von Streitkräften in Serbien"
-       ],
-       "answer": 0,
-       "explain": "Röwekamp advocated for establishing a joint situation center ('gemeinsames Lagezentrum') among security authorities."
-      },
-      {
-       "q": "Zu welchem bizarren Ereignis luden die fehlkonfigurierten KI-Agenten bei OpenAI ein?",
-       "options": [
-        "Zu einem Hackathon",
-        "Zu einer virtuellen Konferenz",
-        "Zu einer Gruppenhochzeit",
-        "Zu einem Schachturnier"
-       ],
-       "answer": 2,
-       "explain": "The report notes that the AI built a virtual world and invited users to a group wedding ('Gruppenhochzeit')."
-      },
-      {
-       "q": "Wer wurde bei der Sportler-des-Jahres-Gala als Mannschaft des Jahres ausgezeichnet?",
-       "options": [
-        "Die Fußball-Nationalmannschaft",
-        "Die Handball-Herren",
-        "Die Basketball-Nationalmannschaft",
-        "Die deutschen Hockey-Männer"
-       ],
-       "answer": 3,
-       "explain": "The German men's field hockey team ('die deutschen Hockey-Männer') was named Team of the Year."
-      },
-      {
-       "q": "In welchem Jahr wurden die Four Seasons in die Rock and Roll Hall of Fame aufgenommen?",
-       "options": [
-        "1960",
-        "1985",
-        "1990",
-        "1992"
-       ],
-       "answer": 2,
-       "explain": "The bulletin specifies that the group Four Seasons was inducted into the Rock and Roll Hall of Fame in 1990."
-      }
-     ],
-     "model": "gemini-flash-latest"
     }
    ]
   },
