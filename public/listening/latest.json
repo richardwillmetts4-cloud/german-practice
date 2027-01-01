@@ -1,10 +1,82 @@
 {
- "updated": "2026-12-31T11:32:17.726Z",
+ "updated": "2027-01-01T11:49:04.154Z",
  "sources": {
   "ts100": {
    "name": "Tagesschau in 100 Sekunden",
    "speed": "Normal speed",
    "episodes": [
+    {
+     "id": "ts100-202701011032",
+     "date": "2027-01-01",
+     "published": "2027-01-01T10:32:00.000Z",
+     "title": "tagesschau in 100 Sekunden",
+     "mime": "audio/mpeg",
+     "description": "tagesschau in 100 Sekunden",
+     "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2027/0101/AU-20270101-1132-1300.mp3",
+     "link": "https://www.tagesschau.de/tagesschau_in_100_sekunden/audio-3688140.html",
+     "duration": "00:02:06",
+     "headline": "Silvesterfeiern weltweit und US-Zölle gegen Kanada",
+     "summaryEn": "This bulletin covers New Year celebrations in Germany and around the world, the ending ceasefire in Ukraine, new US auto tariffs on Canada, and winter storms in California.",
+     "transcript": "Guten Tag, hier ist die Tagesschau in 100 Sekunden.\n\nDeutschland feiert weitgehend friedlich ins neue Jahr. In Berlin kamen zur großen Silvesterparty am Brandenburger Tor etwa 22.000 Menschen. Vielfach musste die Polizei aber doch einschreiten. Passanten und Einsatzkräfte wurden mit Böllern angegriffen. In vielen Großstädten waren die Feuerwehren über Stunden im Einsatz. Zwei Menschen starben bei Unfällen mit Feuerwerk.\n\nSilvesterfeiern in aller Welt: In New York wurde das neue Jahr traditionell mit einer großen Party auf dem Times Square begrüßt. Im brasilianischen Rio de Janeiro versammelten sich Hunderttausende Feiernde bei sommerlichen Temperaturen am Strand. Und in Dubai war das höchste Gebäude der Welt, der Burj Khalifa, vom Feuerwerk eingehüllt.\n\nWaffenruhe zum Jahreswechsel in der Ukraine läuft aus. Trotz zahlreicher gemeldeter Verstöße begrüßten in Kiew Menschen gemeinsam das neue Jahr. Präsident Selenskyj rief in seiner Neujahrsansprache zum weiteren Widerstand gegen Russland auf. Die Feuerpause endet heute am späten Abend.\n\nUS-Regierung kündigt höhere Zölle für kanadische Autos an. Die Einfuhrabgaben sollen von 25 auf 35 Prozent steigen. Auch Autoteile sollen künftig mit 35 Prozent besteuert werden. Kanadas Regierungschef Carney kritisierte den geplanten Schritt und kündigte Gegenmaßnahmen an.\n\nUS-Bundesstaat Kalifornien von schweren Winterstürmen getroffen. In höheren Lagen wie der Sierra Nevada fielen große Mengen Schnee. An tiefer gelegenen Orten regnete es so stark, dass es zu Überflutungen kam. In Los Angeles wurde deswegen die zentrale Silvesterparty abgesagt.\n\nDas Wetter: Heute in Südostbayern oft sonnig und trocken, sonst etwas Sonne mit örtlichen Schauern, in den Mittelgebirgen schneit es. Ab dem Abend im Süden Sturm. Höchstwerte von 0 bis 10 Grad.",
+     "questions": [
+      {
+       "q": "Wie viele Menschen kamen laut Bericht zur Silvesterparty am Brandenburger Tor?",
+       "options": [
+        "Etwa 12.000 Menschen",
+        "Etwa 22.000 Menschen",
+        "Etwa 35.000 Menschen",
+        "Hunderttausende Menschen"
+       ],
+       "answer": 1,
+       "explain": "The report states that approximately 22,000 people attended the celebration at the Brandenburg Gate in Berlin."
+      },
+      {
+       "q": "Wie wurde der Jahreswechsel in Rio de Janeiro gefeiert?",
+       "options": [
+        "Wegen Unwettern nur in geschlossenen Räumen",
+        "Hunderttausende feierten am Strand bei sommerlichen Temperaturen",
+        "Die offizielle Feier wurde kurzfristig abgesagt",
+        "Nur mit einer kleinen Versammlung am Hafen"
+       ],
+       "answer": 1,
+       "explain": "In Rio de Janeiro, hundreds of thousands gathered on the beach celebrating in summer temperatures."
+      },
+      {
+       "q": "Wann endet die genannte Feuerpause zum Jahreswechsel in der Ukraine?",
+       "options": [
+        "Bereits am frühen Nachmittag",
+        "Erst am Ende der Woche",
+        "Heute am späten Abend",
+        "Am darauffolgenden Morgen"
+       ],
+       "answer": 2,
+       "explain": "The news states that the ceasefire ends 'heute am späten Abend' (late this evening)."
+      },
+      {
+       "q": "Auf welchen Prozentsatz sollen die US-Zölle auf kanadische Autos steigen?",
+       "options": [
+        "Auf 25 Prozent",
+        "Auf 30 Prozent",
+        "Auf 40 Prozent",
+        "Auf 35 Prozent"
+       ],
+       "answer": 3,
+       "explain": "The import duties are planned to increase from 25 to 35 percent."
+      },
+      {
+       "q": "Welche Konsequenz hatten die schweren Unwetter in Los Angeles?",
+       "options": [
+        "Die zentrale Silvesterparty wurde abgesagt",
+        "Der gesamte Flugverkehr wurde eingestellt",
+        "Hunderte Wohnhäuser mussten evakuiert werden",
+        "Es kam zu flächendeckenden Stromausfällen"
+       ],
+       "answer": 0,
+       "explain": "Due to heavy rains and flooding in California, the main New Year's Eve party in Los Angeles was cancelled."
+      }
+     ],
+     "model": "gemini-flash-latest"
+    },
     {
      "id": "ts100-202612310831",
      "date": "2026-12-31",
@@ -652,78 +724,6 @@
       }
      ],
      "model": "gemini-3.6-flash"
-    },
-    {
-     "id": "ts100-202612220345",
-     "date": "2026-12-22",
-     "published": "2026-12-22T03:45:00.000Z",
-     "title": "tagesschau in 100 Sekunden",
-     "mime": "audio/mpeg",
-     "description": "tagesschau in 100 Sekunden",
-     "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1222/AU-20261222-0445-2400.mp3",
-     "link": "https://www.tagesschau.de/tagesschau_in_100_sekunden/audio-3670744.html",
-     "duration": "00:02:09",
-     "headline": "Tagesschau: UN-Nachfolge, Rüstungsschutz und VW-Tarifkonflikt",
-     "summaryEn": "The bulletin covers the interim UN leadership appointment, security concerns for the defense industry, parental maintenance rules, VW strike plans, and US chip export controls.",
-     "transcript": "Willkommen zur Tagesschau.\n\nEinigung im UN-Sicherheitsrat: Die Diplomatin Pollard soll übergangsweise für zwei Monate Generalsekretärin der Vereinten Nationen werden. In dieser Zeit soll eine dauerhafte Nachfolge für den bisherigen Generalsekretär Guterres gefunden werden. Er gibt das Amt Ende Dezember nach zehn Jahren ab.\n\nWachsende Sorge vor Angriffen auf deutsche Rüstungsindustrie: Der Vorsitzende im Verteidigungsausschuss des Bundestages, Röwekamp, sagte, Deutschland müsse sich auf die neue Bedrohungslage einstellen. Sicherheitsbehörden müssten sich besser vernetzen. Hintergrund der Forderung sind Vorfälle wie zuletzt die Explosion einer Sprengstofffabrik in Serbien. US-Geheimdienste sehen einen Sabotageakt Russlands.\n\nBundesverfassungsgericht veröffentlicht Entscheidung zum Elternunterhalt: Seit 2020 müssen Kinder für pflegebedürftige Eltern nur dann Unterhalt zahlen, wenn sie mehr als 100.000 Euro im Jahr verdienen. Sieben Städte und Kreise haben dagegen geklagt. Sie müssen seither mehr Heimkosten übernehmen und kritisieren, der Bund hätte das Gesetz nicht in dieser Weise ändern dürfen.\n\nIG Metall ruft zu Warnstreiks bei VW auf. Die Tarifkommission der Gewerkschaft hat das einstimmig beschlossen. Die Friedenspflicht des laufenden Tarifkonflikts endet am 31. Dezember. Wann und in welchem Umfang danach gestreikt wird, soll Anfang des Jahres festgelegt werden. Volkswagen will weitreichende Einsparungen durchsetzen, unter anderem eine Aufweichung der 35-Stunden-Woche.\n\nUS-Kongress beschließt strengere Kontrollen für Chip-Exporte. Nach dem Senat stimmte auch das Repräsentantenhaus für ein Gesetz, das Chinas Zugang zu sensibler US-Technologie einschränken soll. Das Gesetz ist eine Reaktion auf den Skandal um Nvidia-Chef Huang. Damit es in Kraft treten kann, muss US-Präsident Trump noch zustimmen.\n\nDie Wetteraussichten: Ganz im Westen und Südwesten ab und zu etwas Regen, sonst ein Nebeneinander von Wolken und Nebelfeldern, regional auch Sonnenschein, 1 bis 9 Grad.",
-     "questions": [
-      {
-       "q": "Wie lange soll die Diplomatin Pollard das Amt der UN-Generalsekretärin übergangsweise ausüben?",
-       "options": [
-        "Für zwei Monate",
-        "Für sechs Monate",
-        "Bis Ende nächsten Jahres",
-        "Für zehn Monate"
-       ],
-       "answer": 0,
-       "explain": "Pollard is appointed to lead the United Nations on an interim basis for two months."
-      },
-      {
-       "q": "Welcher Vorfall wird als Hintergrund für die Sorge um die Rüstungsindustrie genannt?",
-       "options": [
-        "Ein Cyberangriff auf den Bundestag",
-        "Die Explosion einer Sprengstofffabrik in Serbien",
-        "Ein Brandanschlag auf ein Rüstungswerk in Bayern",
-        "Ein Spionagefall in einem US-Geheimdienst"
-       ],
-       "answer": 1,
-       "explain": "The explosion at an explosives factory in Serbia, suspected as Russian sabotage, prompted the warning."
-      },
-      {
-       "q": "Wann müssen Kinder laut der Regelung seit 2020 für pflegebedürftige Eltern Unterhalt zahlen?",
-       "options": [
-        "Sobald sie eine Festanstellung haben",
-        "Bei einem Gesamtvermögen ab 500.000 Euro",
-        "Wenn keine Pflegeversicherung vorliegt",
-        "Wenn sie mehr als 100.000 Euro im Jahr verdienen"
-       ],
-       "answer": 3,
-       "explain": "Children only have to contribute to their parents' care costs if their annual income exceeds 100,000 euros."
-      },
-      {
-       "q": "Welche Sparmaßnahme will Volkswagen laut Bericht unter anderem durchsetzen?",
-       "options": [
-        "Die Streichung von Weihnachtsgeld",
-        "Die Schließung von drei Standorten",
-        "Eine Aufweichung der 35-Stunden-Woche",
-        "Die vollständige Verlagerung der Produktion"
-       ],
-       "answer": 2,
-       "explain": "Volkswagen intends to implement extensive cost cuts, including loosening the 35-hour work week."
-      },
-      {
-       "q": "Was ist noch erforderlich, damit das US-Gesetz zu Chip-Exporten in Kraft treten kann?",
-       "options": [
-        "Eine erneute Debatte im Repräsentantenhaus",
-        "Die Zustimmung von US-Präsident Trump",
-        "Ein Beschluss der Welthandelsorganisation",
-        "Die offizielle Freigabe durch Nvidia-Chef Huang"
-       ],
-       "answer": 1,
-       "explain": "US President Trump still has to sign off on the bill before it can take effect."
-      }
-     ],
-     "model": "gemini-3.8-flash"
     }
    ]
   },
