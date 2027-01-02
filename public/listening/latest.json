@@ -1,10 +1,82 @@
 {
- "updated": "2027-01-01T11:49:04.154Z",
+ "updated": "2027-01-02T10:50:19.486Z",
  "sources": {
   "ts100": {
    "name": "Tagesschau in 100 Sekunden",
    "speed": "Normal speed",
    "episodes": [
+    {
+     "id": "ts100-202701020936",
+     "date": "2027-01-02",
+     "published": "2027-01-02T09:36:00.000Z",
+     "title": "tagesschau in 100 Sekunden",
+     "mime": "audio/mpeg",
+     "description": "tagesschau in 100 Sekunden",
+     "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2027/0102/AU-20270102-1036-0500.mp3",
+     "link": "https://www.tagesschau.de/tagesschau_in_100_sekunden/audio-3689248.html",
+     "duration": "00:02:09",
+     "headline": "Angriffe auf Iran und Neujahrsänderungen",
+     "summaryEn": "The bulletin covers US and Israeli strikes on Iran and subsequent regional tensions, a meeting of the German security cabinet, the end of a ceasefire in Ukraine, and price changes in the new year.",
+     "transcript": "USA und Israel greifen Iran an. Das US-Militär spricht von großangelegten Kampfhandlungen gegen die iranischen Revolutionsgarden. Laut Präsident Trump ist auch Irans oberster Führer Mojtaba Chamenei das Ziel. Israels Premier Eisenkot sagte, die Attacken würden dem Atomprogramm und den militärischen Fähigkeiten des Landes gelten. Iranische Staatsmedien melden mindestens 13 Tote.\n\nIran reagiert mit Gegenangriffen. Die Islamische Republik feuerte Raketen auf Israel, die wurden aber offenbar weitgehend abgefangen. Luftalarm wegen iranischer Attacken gab es auch in mehreren Golfstaaten, etwa Katar, Bahrain und den Vereinigten Arabischen Emiraten.\n\nBundesregierung ruft Sicherheitskabinett ein. Am späten Vormittag soll es eine Telefonkonferenz geben, das teilte ein Regierungssprecher mit. Dabei soll die Lage im Nahen Osten analysiert werden, auch um den Schutz deutscher Staatsbürger soll es gehen. Dem Sicherheitskabinett gehören unter anderem Bundeskanzler Merz, Verteidigungsminister Pistorius und Außenminister Wadephul an.\n\nWaffenruhe zwischen Ukraine und Russland beendet. Direkt nach der vereinbarten Feuerpause über den Jahreswechsel gab es in weiten Teilen der Ukraine Luftalarm. Er wurde aber größtenteils kurz danach wieder aufgehoben. Von neuen Angriffen ist bisher nichts bekannt.\n\nÄnderungen im neuen Jahr. Der Tankrabatt ist ausgelaufen. Er hatte die Steuern auf Kraftstoffe um knapp 17 Cent gesenkt. Das Deutschlandticket kostet jetzt 66,80 Euro pro Monat. Zuzahlungen für Medikamente liegen jetzt höher, zwischen 7,50 Euro und 15 Euro. Auch die Tabaksteuer ist gestiegen.\n\nDas Wetter: Heute im Osten und Nordosten noch windig bis stürmisch und dazu vor allem am Vormittag noch Schneefälle, in tiefen Lagen Regen. Sonst teils dichte Wolken, teils etwas Sonne mit einigen Schauer- und Regenschauern. Am freundlichsten im Südwesten. minus 1 bis plus 7 Grad.",
+     "questions": [
+      {
+       "q": "Was meldeten iranische Staatsmedien nach den US- und israelischen Angriffen?",
+       "options": [
+        "Mindestens 13 Todesopfer",
+        "Die Zerstörung einer Atomanlage",
+        "Den Rücktritt der Revolutionsgarden",
+        "Schwere Schäden an Regierungsgebäuden"
+       ],
+       "answer": 0,
+       "explain": "Iranian state media reported at least 13 dead following the attacks."
+      },
+      {
+       "q": "In welchen Ländern gab es infolge iranischer Angriffe laut Bericht ebenfalls Luftalarm?",
+       "options": [
+        "Im Libanon und in Syrien",
+        "In Saudi-Arabien und Kuwait",
+        "In Katar, Bahrain und den VAE",
+        "Im Irak, in Jordanien und Ägypten"
+       ],
+       "answer": 2,
+       "explain": "Air raid alerts were reported in several Gulf states, specifically Qatar, Bahrain, and the UAE."
+      },
+      {
+       "q": "Welches Thema soll im Sicherheitskabinett unter anderem besprochen werden?",
+       "options": [
+        "Ein Waffenstillstandsabkommen für Gaza",
+        "Der Schutz deutscher Staatsbürger vor Ort",
+        "Die Evakuierung aller Botschaften im Golf",
+        "Eine Lieferung von Flugabwehrraketen"
+       ],
+       "answer": 1,
+       "explain": "The security cabinet aims to analyze the Middle East situation, including protecting German citizens."
+      },
+      {
+       "q": "Was geschah direkt nach dem Ende der Feuerpause über den Jahreswechsel in der Ukraine?",
+       "options": [
+        "Großflächiger Stromausfall im ganzen Land",
+        "Schwere Artillerieangriffe im Donbass",
+        "Luftalarm in weiten Teilen des Landes",
+        "Beginn neuer Friedensverhandlungen"
+       ],
+       "answer": 2,
+       "explain": "Immediately after the holiday ceasefire, air raid sirens sounded across large parts of Ukraine."
+      },
+      {
+       "q": "Wie viel kostet das Deutschlandticket nach den neuen Änderungen pro Monat?",
+       "options": [
+        "49,00 Euro",
+        "58,50 Euro",
+        "72,00 Euro",
+        "66,80 Euro"
+       ],
+       "answer": 3,
+       "explain": "The price of the Deutschlandticket is reported to now be €66.80 per month."
+      }
+     ],
+     "model": "gemini-flash-latest"
+    },
     {
      "id": "ts100-202701011032",
      "date": "2027-01-01",
@@ -652,78 +724,6 @@
       }
      ],
      "model": "gemini-flash-lite-latest"
-    },
-    {
-     "id": "ts100-202612230959",
-     "date": "2026-12-23",
-     "published": "2026-12-23T09:59:00.000Z",
-     "title": "tagesschau in 100 Sekunden",
-     "mime": "audio/mpeg",
-     "description": "tagesschau in 100 Sekunden",
-     "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1223/AU-20261223-1059-1200.mp3",
-     "link": "https://www.tagesschau.de/tagesschau_in_100_sekunden/audio-3674044.html",
-     "duration": "00:02:58",
-     "headline": "Tagesschau: Tod von Clint Eastwood und aktuelle Weltnachrichten",
-     "summaryEn": "This news bulletin reports on the passing of actor Clint Eastwood, Trump's meeting with Israel's prime minister, fresh missile strikes in Ukraine, rising donation numbers in Germany, and upcoming changes to border controls.",
-     "transcript": "Guten Morgen, ich begrüße Sie zur Tagesschau.\n\nTrauer um Clint Eastwood. Der US-Schauspieler und Regisseur starb im Alter von 96 Jahren. Das teilte eine Sprecherin der Familie mit. Eastwood wurde in den 1960er Jahren mit Rollen in Italo-Western und später in der Filmreihe \"Dirty Harry\" zum Star. Auch als Regisseur feierte er große Erfolge und gewann mehrere Oscars.\n\nIsraels neuer Premierminister Eisenkot bei Trump. Der US-Präsident empfing Eisenkot auf seinem Anwesen in Mar-a-Lago in Florida. Im Mittelpunkt der Gespräche stand der Konflikt mit Iran. Trump sagte, es gebe keinen konkreten Plan für ein erneutes militärisches Vorgehen gegen das Land.\n\nErneut massive russische Luftangriffe auf die Ukraine. Kurz vor der vereinbarten Waffenruhe gab es in der Hauptstadt Kiew zahlreiche Raketeneinschläge. Mindestens zwei Menschen wurden laut Behörden getötet. In einigen Stadtteilen fielen Strom und Wasser aus. Bei Angriffen in der Stadt Saporischschja gab es nach Angaben des Zivilschutzes mindestens sieben Tote.\n\nSpendenbereitschaft in Deutschland weiter hoch. Die Diakonie Katastrophenhilfe verzeichnet 2026 mehr Spenden als im Vorjahr. Den Menschen sei das Schicksal von Millionen Notleidenden nicht egal, sagte Präsidentin Prün. Auch Caritas international und Welthungerhilfe betonten, man erlebe nach wie vor eine große Solidarität. Das sei gerade in wirtschaftlich schwierigen Zeiten bemerkenswert.\n\nWeniger stationäre Grenzkontrollen ab Januar. Vor der deutschen Grenze soll es stattdessen mehr mobile Fahndungen geben, wie ein Sprecher des Bundesinnenministeriums sagte. Begründet wird das unter anderem mit gesunkenen Asylbewerberzahlen. Die etwa 12.000 Bundespolizisten sollen im Einsatz bleiben, auch Zurückweisungen soll es weiter geben. Die Regelung für die Kontrollen gilt noch bis März.\n\nTeslas dürfen in Deutschland Fahrassistenzsysteme nutzen. Das teilte das Bundesverkehrsministerium auf X mit. Das Unternehmen müsse nun noch das notwendige Software-Update bereitstellen. Bei dem System handelt es sich um eine Vorstufe für selbstfahrende Autos, bei der der Mensch am Steuer weiter die Verantwortung trägt und jederzeit eingreifen können muss.\n\nSpaceX holt erstmals Starship-Rakete vollständig zurück. Kurz nach dem Start wurde die untere Raketenstufe von Greifarmen wieder aufgefangen. Die obere Raketenstufe flog ins All, umrundete etwa 24 Stunden die Erde und wurde dann ebenfalls aufgefangen. Beide Teile könnten erneut verwendet werden, hieß es vom US-Unternehmen.\n\nDas Wetter: Heute viele Wolken, nur hier und da mal Sonne und gebietsweise Regen, in den südlichen und östlichen Höhenlagen etwas Schnee möglich. Von Nordwesten auflebender Wind. Höchstwerte 2 bis 9 Grad.",
-     "questions": [
-      {
-       "q": "Wodurch wurde Clint Eastwood in den 1960er Jahren bekannt?",
-       "options": [
-        "Durch seine Siege bei den Oscar-Verleihungen",
-        "Durch Rollen in Italo-Western",
-        "Durch die Regie von Dokumentarfilmen",
-        "Durch seine Moderation im US-Fernsehen"
-       ],
-       "answer": 1,
-       "explain": "The report states that Eastwood became a star in the 1960s through roles in Spaghetti Westerns (Italo-Western)."
-      },
-      {
-       "q": "Was sagte Donald Trump über ein militärisches Vorgehen gegen den Iran?",
-       "options": [
-        "Ein Militäreinsatz sei bereits fest eingeplant.",
-        "Er wolle vor einer Entscheidung den UN-Sicherheitsrat befragen.",
-        "Es gebe aktuell keinen konkreten Plan für ein solches Vorgehen.",
-        "Die USA würden sich an keinen weiteren Militäraktionen beteiligen."
-       ],
-       "answer": 2,
-       "explain": "Trump explicitly stated that there was no concrete plan for renewed military action against Iran."
-      },
-      {
-       "q": "Wie viele Todesopfer gab es laut Zivilschutz bei den Angriffen in Saporischschja?",
-       "options": [
-        "Mindestens zwei Tote",
-        "Mindestens fünf Tote",
-        "Mindestens sieben Tote",
-        "Mindestens zehn Tote"
-       ],
-       "answer": 2,
-       "explain": "Civil defense reported at least seven fatalities following attacks in the city of Zaporizhzhia."
-      },
-      {
-       "q": "Welche Entwicklung meldete die Diakonie Katastrophenhilfe für das Jahr 2026?",
-       "options": [
-        "Mehr Spenden als im Vorjahr",
-        "Einen deutlichen Rückgang der Spenden",
-        "Gleichbleibende Einnahmen im Vergleich zu 2025",
-        "Eine Halbierung der Hilfsgelder"
-       ],
-       "answer": 0,
-       "explain": "The report highlights that the organization recorded more donations in 2026 than in the previous year."
-      },
-      {
-       "q": "Was soll ab Januar an den deutschen Grenzen anstelle stationärer Kontrollen verstärkt werden?",
-       "options": [
-        "Elektronische Grenzzäune",
-        "Mobile Fahndungen",
-        "Überwachungsflüge durch Drohnen",
-        "Vollständige Grenzschließungen"
-       ],
-       "answer": 1,
-       "explain": "The spokesperson mentioned that there will be more mobile searches instead of stationary border controls."
-      }
-     ],
-     "model": "gemini-3.6-flash"
     }
    ]
   },
